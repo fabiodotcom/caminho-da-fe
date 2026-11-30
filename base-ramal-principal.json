@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edicao": "19.1",
-  "atualizado": "30/10/2026",
+  "edicao": "19.2",
+  "atualizado": "30/11/2026",
   "arquivo": "ramal-principal.pdf"
  },
  "hosp": [
@@ -59,8 +59,8 @@
    "tipo_acomodacao": "Pousada"
   },
   {
-   "id": "h0c828e0148",
-   "nome": "Casa do Lago (c/ piscina)",
+   "id": "he3d25af6d7",
+   "nome": "Casa do Lago",
    "municipio": "Águas da Prata",
    "uf": "SP",
    "tipo": "hospedagem",
@@ -205,7 +205,7 @@
    "preco_min": 50.0,
    "preco_max": 80.0,
    "preco_apartir": false,
-   "preco_texto": "Diária de: R$ 50,00 | a R$ 80,00 Fábio",
+   "preco_texto": "Diária de: R$ 50,00 | a R$ 80,00",
    "incluso": "",
    "telefones": [
     {
@@ -214,7 +214,7 @@
      "movel": true
     }
    ],
-   "contato": "",
+   "contato": "Fábio",
    "email": "fwey1972@gmail.com",
    "site": "",
    "instagram": "",
@@ -729,11 +729,11 @@
    "ramal": "",
    "km_inicio": 0.45,
    "fora_trilha_km": null,
-   "preco_min": 100.0,
-   "preco_max": 135.0,
+   "preco_min": 150.0,
+   "preco_max": null,
    "preco_apartir": false,
-   "preco_texto": "Diária de: R$ 100,00 CREDENCIAL | a R$ 135,00",
-   "incluso": "Incluso café da manhã, | Almoço e Jantar sob consulta.",
+   "preco_texto": "Diária de: R$ 150,00",
+   "incluso": "Incluso café da manhã, | Para datas específicas consultar disponibilidade de quarto coletivo por R$100,00",
    "telefones": [
     {
      "numero": "(19) 99757-1215",
@@ -741,12 +741,12 @@
      "movel": true
     }
    ],
-   "contato": "Thaís",
+   "contato": "Thaís / Almoço e Jantar sob consulta.",
    "email": "contato.thaisaraujo@gmail.com",
    "site": "",
    "instagram": "",
    "endereco": "Av Armando Sales de Oliveira, 150, Centro",
-   "observacoes": "$ QTO - SLG/DBL/Beliche/WC CL /VS APTO - Beliche/VS Flat- VS",
+   "observacoes": "$ QTO - SLG/DBL/Beliche/WC CL VS/ APTO - Beliche/VS Flat- VS",
    "credencial": true,
    "pagina_pdf": 4,
    "revisar": [],
@@ -1240,8 +1240,8 @@
    "tipo_acomodacao": ""
   },
   {
-   "id": "haa3870aa55",
-   "nome": "Bicicletaria Prata Adventure",
+   "id": "h2c5e3a5e82",
+   "nome": "Bicicletaria Prata Aventura",
    "municipio": "Águas da Prata",
    "uf": "SP",
    "tipo": "apoio",
@@ -2540,6 +2540,54 @@
    "tipo_acomodacao": "Hotel"
   },
   {
+   "id": "h82b95730ba",
+   "nome": "Pousada Ca.Fé",
+   "municipio": "Andradas",
+   "uf": "MG",
+   "tipo": "hospedagem",
+   "categoria": "Pousada",
+   "km_pdf": 282.5,
+   "ramal": "",
+   "km_inicio": 34.5,
+   "fora_trilha_km": null,
+   "preco_min": 100.0,
+   "preco_max": 150.0,
+   "preco_apartir": false,
+   "preco_texto": "Diária de: R$ 100,00 | a R$ 150,00",
+   "incluso": "",
+   "telefones": [
+    {
+     "numero": "(19) 98331-7256",
+     "whatsapp": true,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "barbaramartinelli14@hotmail.com",
+   "site": "",
+   "instagram": "",
+   "endereco": "Pousada.fe Área Rural, S/N",
+   "observacoes": "QT/ TPL/TV/VT",
+   "credencial": false,
+   "pagina_pdf": 8,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "cafe",
+    "cartao",
+    "estac_bike",
+    "estacionamento",
+    "lavanderia",
+    "piscina",
+    "quarto_triplo",
+    "refeicoes",
+    "tv",
+    "ventilador",
+    "wifi"
+   ],
+   "tipo_acomodacao": "Pousada"
+  },
+  {
    "id": "hbb37546155",
    "nome": "Porto das Asas Park Hotel",
    "municipio": "Andradas",
@@ -2976,7 +3024,7 @@
    "endereco": "Bairro São Pedro da Barra",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 9,
+   "pagina_pdf": 10,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -3360,11 +3408,11 @@
      "movel": true
     }
    ],
-   "contato": "Adamares / Telefone",
+   "contato": "Adamares",
    "email": "adamaresb@yahoo.com.br",
    "site": "",
    "instagram": "",
-   "endereco": "Rodovia São José (São José do Mato Dentro) 8,5 km de Taguá até o Bairro de Crisólia em Ouro Fino/MG Pousada",
+   "endereco": "Rodovia São José (São José do Mato Dentro) 8,5 km de Taguá até o Bairro de Crisólia em Ouro Fino/MG",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
    "pagina_pdf": 10,
@@ -3414,7 +3462,7 @@
    "endereco": "Estrada São José Mato Dentro",
    "observacoes": "TPL / WC CL / TV / VS",
    "credencial": false,
-   "pagina_pdf": 10,
+   "pagina_pdf": 11,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -3698,11 +3746,11 @@
      "movel": true
     }
    ],
-   "contato": "Telefone",
+   "contato": "",
    "email": "adm@gffarma.com.br",
    "site": "",
    "instagram": "gffarma.oficial",
-   "endereco": "Rua Maria Joaquina,160- Crisólia 06 km de Crisólia até Ouro Fino/MG trecho de Minas, possui um boa infraestrutura de apoio aos Peregrinos. algum auxilio médico em casos de contusão, etc. a culinária típica mineira que é vasta em doces e queijos. típico que ficou famoso é o viradinho vegano, que vale a pena experimentar. Fino/MG são os monumentos construídos em homenagem ao Menino da Porteira distribuidos pelo centro da cidade. se torna ponto estratégico no Caminho da Fé, pois recebe o Ramal de e o Ramal Medalha Milagrosa, veja no site mais informações. Pousada",
+   "endereco": "Rua Maria Joaquina,160- Crisólia 06 km de Crisólia até Ouro Fino/MG trecho de Minas, possui um boa infraestrutura de apoio aos Peregrinos. algum auxilio médico em casos de contusão, etc. a culinária típica mineira que é vasta em doces e queijos. típico que ficou famoso é o viradinho vegano, que vale a pena experimentar. Fino/MG são os monumentos construídos em homenagem ao Menino da Porteira distribuidos pelo centro da cidade. se torna ponto estratégico no Caminho da Fé, pois recebe o Ramal de e o Ramal Medalha Milagrosa, veja no site mais informações.",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
    "pagina_pdf": 11,
@@ -3728,7 +3776,7 @@
    "preco_min": 70.0,
    "preco_max": null,
    "preco_apartir": true,
-   "preco_texto": "Diária a partir de: R$70,00",
+   "preco_texto": "Diária a partir de: | R$ 70,00",
    "incluso": "",
    "telefones": [
     {
@@ -3742,14 +3790,14 @@
      "movel": true
     }
    ],
-   "contato": "Nilza",
+   "contato": "Nilza / Telefone",
    "email": "recantojacaranda2023@gmail.com",
    "site": "",
    "instagram": "",
-   "endereco": "Rua General Osório, 148, Casa 3 , Centro",
-   "observacoes": "TPL/ WC CL / VS",
+   "endereco": "Rua General Osório, 148, Casa 3 , Centro Pousada",
+   "observacoes": "(05 pessoas) TPL/ WC CL / VS",
    "credencial": false,
-   "pagina_pdf": 11,
+   "pagina_pdf": 12,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -4158,7 +4206,7 @@
    "endereco": "Rua Gustavo Barbosa, 135, Centro",
    "observacoes": "SLG/DBL/TPL APTO/ FB TV/VT/VS",
    "credencial": true,
-   "pagina_pdf": 12,
+   "pagina_pdf": 13,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -4269,6 +4317,7 @@
     "banheiro_coletivo",
     "banheiro_privativo",
     "cafe",
+    "estacionamento",
     "quarto_individual",
     "quarto_triplo",
     "tv",
@@ -4608,7 +4657,7 @@
    "endereco": "Praça Edson Chiste Bailoni, 55",
    "observacoes": "QT DBL/TPL/WC CL/ VS/TV",
    "credencial": false,
-   "pagina_pdf": 13,
+   "pagina_pdf": 14,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -4628,6 +4677,54 @@
     "wifi"
    ],
    "tipo_acomodacao": "Pousada"
+  },
+  {
+   "id": "h2931791b4a",
+   "nome": "Chalé Refúgio da Fé",
+   "municipio": "Ouro Fino",
+   "uf": "MG",
+   "tipo": "hospedagem",
+   "categoria": "Chalé",
+   "km_pdf": 242.4,
+   "ramal": "",
+   "km_inicio": 74.6,
+   "fora_trilha_km": null,
+   "preco_min": 100.0,
+   "preco_max": 130.0,
+   "preco_apartir": false,
+   "preco_texto": "Diária de : R$ 100,00 | a R$ 130,00",
+   "incluso": "",
+   "telefones": [
+    {
+     "numero": "(35) 98875-2926",
+     "whatsapp": true,
+     "movel": true
+    }
+   ],
+   "contato": "Telefone",
+   "email": "refugiodafe.ourofino@gmail.com",
+   "site": "",
+   "instagram": "refugiodafe.ourofino",
+   "endereco": "Rua: José Lino Simões,1101-Pavoeiro e que promove outros caminho de peregrinação e rotas turísticas. e a Matriz de São Geraldo Magela - linda Igreja. o centro de compras com produtos artesanais em crochê. Pousada",
+   "observacoes": "APTO/SGL/TV/AC",
+   "credencial": false,
+   "pagina_pdf": 14,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "ar_condicionado",
+    "banheiro_privativo",
+    "cafe",
+    "carregador",
+    "cartao",
+    "estac_bike",
+    "estacionamento",
+    "lavanderia",
+    "quarto_individual",
+    "tv",
+    "wifi"
+   ],
+   "tipo_acomodacao": "Casa de família"
   },
   {
    "id": "h20cfef68f5",
@@ -4937,7 +5034,7 @@
    "endereco": "Avenida Alvarenga Peixoto,",
    "observacoes": "QTO - TV/WC",
    "credencial": false,
-   "pagina_pdf": 14,
+   "pagina_pdf": 15,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -4980,7 +5077,7 @@
    "endereco": "Praça Tiradentes 433",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 14,
+   "pagina_pdf": 15,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -5004,7 +5101,7 @@
    "preco_min": 95.0,
    "preco_max": null,
    "preco_apartir": false,
-   "preco_texto": "Diária de : R$ 95,00",
+   "preco_texto": "Diária de : R$ 95,00 Rony",
    "incluso": "Incluso café da manhã. | Jantar R$35,00",
    "telefones": [
     {
@@ -5013,14 +5110,14 @@
      "movel": true
     }
    ],
-   "contato": "Rony",
+   "contato": "",
    "email": "ronycorrea@hotmail.com",
    "site": "",
    "instagram": "",
    "endereco": "Rua Faustino Soares de Araujo, 31, Centro",
    "observacoes": "QT- TPL / VT / TV",
    "credencial": false,
-   "pagina_pdf": 14,
+   "pagina_pdf": 15,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -5069,7 +5166,7 @@
    "endereco": "Rua Engenheiro Alvares Maciel,",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 14,
+   "pagina_pdf": 15,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -5164,10 +5261,10 @@
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
-    "apoio_bike",
     "banheiro_coletivo",
     "beliche",
     "cafe",
+    "estac_bike",
     "estacionamento",
     "lavanderia",
     "piscina",
@@ -5384,7 +5481,7 @@
    "endereco": "Rua Barbara Heliodora, 196, Centro",
    "observacoes": "QT - SGL/DBL APTO - SGL - DBL/ TPL AC/VT/TV/FB",
    "credencial": false,
-   "pagina_pdf": 15,
+   "pagina_pdf": 16,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -5438,7 +5535,7 @@
    "endereco": "Av. Alvarenga Peixoto, 628, Centro",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 15,
+   "pagina_pdf": 16,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -5484,7 +5581,7 @@
    "endereco": "Rua Preito Afonso Troyse, 43, Centro",
    "observacoes": "DBL/TPL/Beliche/VT/VS",
    "credencial": false,
-   "pagina_pdf": 15,
+   "pagina_pdf": 16,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -5536,7 +5633,7 @@
    "endereco": "Av. Arlindo Bonamichi, 595 e 597, Santa Isabel (saída da cidade, após a ponte)",
    "observacoes": "QT/TPL /VT/ TV/WC CL",
    "credencial": false,
-   "pagina_pdf": 15,
+   "pagina_pdf": 16,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -5779,7 +5876,7 @@
    "endereco": "MG-290, entrada dos bairros do Romas",
    "observacoes": "QTO-SGL/ DBL / TPL/VT",
    "credencial": false,
-   "pagina_pdf": 16,
+   "pagina_pdf": 17,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -5834,7 +5931,7 @@
    "endereco": "Rod. Otacilio Bonamichi, 174 D, Santa Izabel",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 16,
+   "pagina_pdf": 17,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -5888,7 +5985,7 @@
    "endereco": "Bairro dos Romas (06km depois de Inconfidentes)",
    "observacoes": "APTO/ SGL QT TPL DBL/ WC CL /VT",
    "credencial": false,
-   "pagina_pdf": 16,
+   "pagina_pdf": 17,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -5948,7 +6045,7 @@
    "endereco": "Bairro dos Romas a 07 km da cidade",
    "observacoes": "QT TPL WC CL /APTO TV / AR / AC",
    "credencial": false,
-   "pagina_pdf": 16,
+   "pagina_pdf": 17,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -6191,47 +6288,6 @@
    "tipo_acomodacao": "Pousada"
   },
   {
-   "id": "h150252760b",
-   "nome": "Emporio Do Cumpadre",
-   "municipio": "Borda da Mata",
-   "uf": "MG",
-   "tipo": "apoio",
-   "categoria": "Ponto de apoio",
-   "km_pdf": 217.0,
-   "ramal": "",
-   "km_inicio": 100.0,
-   "fora_trilha_km": null,
-   "preco_min": null,
-   "preco_max": null,
-   "preco_apartir": false,
-   "preco_texto": "",
-   "incluso": "",
-   "telefones": [
-    {
-     "numero": "(35) 99893-1515",
-     "whatsapp": false,
-     "movel": true
-    }
-   ],
-   "contato": "",
-   "email": "emporiodocumpadre.bm@gmail.com",
-   "site": "",
-   "instagram": "",
-   "endereco": "Av. Edna Maria da Silva Ribeiro , 1260, Santa Rita",
-   "observacoes": "PONTO DE APOIO WC",
-   "credencial": false,
-   "pagina_pdf": 17,
-   "revisar": [],
-   "origem": "pdf_ed19",
-   "comodidades": [
-    "cafe",
-    "cartao",
-    "refeicoes",
-    "wifi"
-   ],
-   "tipo_acomodacao": ""
-  },
-  {
    "id": "h9dc6b638a6",
    "nome": "Espaço Zen Massagem Ikigai",
    "municipio": "Borda da Mata",
@@ -6254,14 +6310,14 @@
      "movel": true
     }
    ],
-   "contato": "",
+   "contato": "Thiago",
    "email": "thiagopaixaom23@gmail.com",
    "site": "",
    "instagram": "",
    "endereco": "Rua Amadeu Bertolaccini, 28, Centro",
    "observacoes": "PONTO DE APOIO MASSAGEM WCCL",
    "credencial": false,
-   "pagina_pdf": 17,
+   "pagina_pdf": 18,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -6299,7 +6355,7 @@
    "endereco": "Rua Francisco Marques da Costa, 531, Santa Rita",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 17,
+   "pagina_pdf": 18,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -6340,7 +6396,7 @@
    "endereco": "Rua Franscisco Marques da Costa, 531,",
    "observacoes": "PONTO DE APOIO WCCL",
    "credencial": false,
-   "pagina_pdf": 17,
+   "pagina_pdf": 18,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -6381,7 +6437,7 @@
    "endereco": "Rua: João Batista dos Santos,",
    "observacoes": "QT / DBL / TPL / TV / VT /",
    "credencial": false,
-   "pagina_pdf": 17,
+   "pagina_pdf": 18,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -6399,47 +6455,102 @@
    "tipo_acomodacao": "Casa de família"
   },
   {
-   "id": "h054adbb25b",
-   "nome": "Empório da Picanha",
+   "id": "he355f56701",
+   "nome": "Café e Pousada Empório do Cumpadre",
    "municipio": "Borda da Mata",
    "uf": "MG",
-   "tipo": "apoio",
-   "categoria": "Ponto de apoio",
+   "tipo": "hospedagem",
+   "categoria": "Pousada",
    "km_pdf": 215.6,
    "ramal": "",
    "km_inicio": 101.4,
-   "fora_trilha_km": 0.4,
-   "preco_min": null,
+   "fora_trilha_km": 0.11,
+   "preco_min": 120.0,
    "preco_max": null,
    "preco_apartir": false,
-   "preco_texto": "",
-   "incluso": "",
+   "preco_texto": "Diária R$ 120,00",
+   "incluso": "Incluso Café da Manhã",
    "telefones": [
     {
-     "numero": "(35) 99987-0670",
+     "numero": "(35) 99893-1515",
      "whatsapp": true,
      "movel": true
     }
    ],
-   "contato": "Priscila",
-   "email": "pc358253l@gmail.com",
+   "contato": "",
+   "email": "emporiodocumpadre.cafe@gmail.com",
    "site": "",
-   "instagram": "",
-   "endereco": "Rua Edna Maria Silva Ribeiro,",
-   "observacoes": "PONTO DE APOIO",
+   "instagram": "emporiocum",
+   "endereco": "Av: Edna Maria da Silva Ribeiro,1260- Santa Rira",
+   "observacoes": "APTO/SGL/DBL/TPL/TV/AC",
    "credencial": false,
    "pagina_pdf": 18,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
+    "ar_condicionado",
+    "banheiro_privativo",
     "cafe",
     "cartao",
     "estac_bike",
     "estacionamento",
+    "quarto_duplo",
+    "quarto_individual",
+    "quarto_triplo",
     "refeicoes",
+    "tv",
     "wifi"
    ],
-   "tipo_acomodacao": ""
+   "tipo_acomodacao": "Pousada"
+  },
+  {
+   "id": "h3bc4cb0c3d",
+   "nome": "Pousada Sagrada Familia",
+   "municipio": "Borda da Mata",
+   "uf": "MG",
+   "tipo": "hospedagem",
+   "categoria": "Pousada",
+   "km_pdf": 215.3,
+   "ramal": "",
+   "km_inicio": 101.7,
+   "fora_trilha_km": 0.17,
+   "preco_min": 90.0,
+   "preco_max": 130.0,
+   "preco_apartir": false,
+   "preco_texto": "Diária de R$ 90,00 | a R$ 130,00",
+   "incluso": "",
+   "telefones": [
+    {
+     "numero": "(35) 99839-0319",
+     "whatsapp": false,
+     "movel": true
+    },
+    {
+     "numero": "(35) 98445-2414",
+     "whatsapp": true,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "pousadasagradafamiliabm@gmail.com",
+   "site": "",
+   "instagram": "pousadasagradafamiliabm",
+   "endereco": "Rua: Benedito Cobra,145-Santa Rita",
+   "observacoes": "QT/DBL/TPL/VT/VS",
+   "credencial": false,
+   "pagina_pdf": 18,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "cartao",
+    "estac_bike",
+    "estacionamento",
+    "lavanderia",
+    "quarto_duplo",
+    "quarto_triplo",
+    "ventilador"
+   ],
+   "tipo_acomodacao": "Pousada"
   },
   {
    "id": "h5dde3f013e",
@@ -6631,7 +6742,7 @@
    "endereco": "Rua Eduardo Amaral, 395 A, Centro",
    "observacoes": "APTO SGL - DBL / QT TPL WC CL / VT/ TV /WC",
    "credencial": false,
-   "pagina_pdf": 18,
+   "pagina_pdf": 19,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -6682,7 +6793,7 @@
    "endereco": "Av. Wilson Megale, 789, Centro",
    "observacoes": "APTO TV / QT / WC CL",
    "credencial": false,
-   "pagina_pdf": 18,
+   "pagina_pdf": 19,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -6726,7 +6837,7 @@
    "endereco": "Rua Eduardo Amaral, 554, Centro",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 18,
+   "pagina_pdf": 19,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -6747,7 +6858,7 @@
    "km_pdf": 214.8,
    "ramal": "",
    "km_inicio": 102.2,
-   "fora_trilha_km": 0.02,
+   "fora_trilha_km": 0.07,
    "preco_min": null,
    "preco_max": null,
    "preco_apartir": false,
@@ -6767,7 +6878,7 @@
    "endereco": "Rua Eduardo Amaral, 642, Centro",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 18,
+   "pagina_pdf": 19,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -6808,7 +6919,7 @@
    "endereco": "Travessa Silvio Monteiro de Carvalho,",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 18,
+   "pagina_pdf": 19,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -6849,7 +6960,7 @@
    "endereco": "Rua Dois, 47, Bairro Santa Cruz",
    "observacoes": "QT DBL / TPL WC CL/ VS",
    "credencial": false,
-   "pagina_pdf": 18,
+   "pagina_pdf": 19,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -6896,7 +7007,7 @@
    "endereco": "Praça Antônio Megale, 46, Centro",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 18,
+   "pagina_pdf": 19,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -7043,8 +7154,8 @@
    "tipo_acomodacao": ""
   },
   {
-   "id": "h2c68d4e355",
-   "nome": "Hostel no Caminho",
+   "id": "h24d3ec1827",
+   "nome": "Hostel e Pousada No Caminho",
    "municipio": "Borda da Mata",
    "uf": "MG",
    "tipo": "hospedagem",
@@ -7094,6 +7205,59 @@
    "tipo_acomodacao": "Pousada"
   },
   {
+   "id": "h5d55a0c294",
+   "nome": "Aconchego de Minas",
+   "municipio": "Borda da Mata",
+   "uf": "MG",
+   "tipo": "hospedagem",
+   "categoria": "Outro",
+   "km_pdf": 214.6,
+   "ramal": "",
+   "km_inicio": 102.4,
+   "fora_trilha_km": 0.3,
+   "preco_min": 100.0,
+   "preco_max": 170.0,
+   "preco_apartir": false,
+   "preco_texto": "Diária de R$ 100,00 | a R$ 170,00",
+   "incluso": "Incluso Café da manhã",
+   "telefones": [
+    {
+     "numero": "(35) 99763-8234",
+     "whatsapp": false,
+     "movel": true
+    },
+    {
+     "numero": "(35) 99914-3648",
+     "whatsapp": false,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "marcelo-41@live.com",
+   "site": "",
+   "instagram": "pousada_aconchegodeminas",
+   "endereco": "Rua: Professor Afonso Antônio Florenciano,69-centro",
+   "observacoes": "QT/SGL/DBL/TPL/TV/VS",
+   "credencial": false,
+   "pagina_pdf": 20,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "cafe",
+    "cartao",
+    "estac_bike",
+    "estacionamento",
+    "lavanderia",
+    "quarto_duplo",
+    "quarto_individual",
+    "quarto_triplo",
+    "tv",
+    "ventilador",
+    "wifi"
+   ],
+   "tipo_acomodacao": "Pousada"
+  },
+  {
    "id": "h735e292996",
    "nome": "Pousada Bordão da Mata",
    "municipio": "Borda da Mata",
@@ -7128,7 +7292,7 @@
    "endereco": "Rua Padre José Oriolo, 28, Centro",
    "observacoes": "QT DBL / TPL WC CL / VS APTO DBL",
    "credencial": false,
-   "pagina_pdf": 19,
+   "pagina_pdf": 20,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -7179,7 +7343,7 @@
    "endereco": "Pç Nossa Senhora do Carmo, 116, 3º andar (ESCADAS)",
    "observacoes": "QT DBL / TPL /VS",
    "credencial": false,
-   "pagina_pdf": 19,
+   "pagina_pdf": 20,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -7227,7 +7391,7 @@
    "endereco": "Rua Raul Cobra, 151, Centro",
    "observacoes": "QT - TPL/BELICHE/WC CL/ VT/ VS TV/VS",
    "credencial": false,
-   "pagina_pdf": 19,
+   "pagina_pdf": 20,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -7242,6 +7406,55 @@
     "refeicoes",
     "translado",
     "tv",
+    "ventilador",
+    "wifi"
+   ],
+   "tipo_acomodacao": "Pousada"
+  },
+  {
+   "id": "h93eaee7e41",
+   "nome": "Pousada Tia Marina",
+   "municipio": "Borda da Mata",
+   "uf": "MG",
+   "tipo": "hospedagem",
+   "categoria": "Pousada",
+   "km_pdf": 214.3,
+   "ramal": "",
+   "km_inicio": 102.7,
+   "fora_trilha_km": 0.15,
+   "preco_min": 140.0,
+   "preco_max": 250.0,
+   "preco_apartir": false,
+   "preco_texto": "Diária de R$ 140,00 | a R$ 250,00",
+   "incluso": "Incluso Café da manhã",
+   "telefones": [
+    {
+     "numero": "(35) 99862-2524",
+     "whatsapp": true,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "pousadatiamarina@gmail.com",
+   "site": "",
+   "instagram": "pousadatiamarina",
+   "endereco": "Rua: Alfredo Borges Teixeira,120-Centro",
+   "observacoes": "QT/SGL/DBL/TPL/VS",
+   "credencial": false,
+   "pagina_pdf": 20,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "apoio_bike",
+    "cafe",
+    "carregador",
+    "cartao",
+    "estacionamento",
+    "lavanderia",
+    "quarto_duplo",
+    "quarto_individual",
+    "quarto_triplo",
+    "refeicoes",
     "ventilador",
     "wifi"
    ],
@@ -7287,7 +7500,7 @@
    "endereco": "Rua Oswaldo Barbosa Dias, 43,Nsa. Sra. de Fátima Traslado da Matriz - Pousada - Matriz",
    "observacoes": "APTO DBL/ TPL / WC/CL/ TV",
    "credencial": false,
-   "pagina_pdf": 19,
+   "pagina_pdf": 20,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -7337,7 +7550,7 @@
    "endereco": "",
    "observacoes": "QT - TPL/BELICHE/VT",
    "credencial": false,
-   "pagina_pdf": 19,
+   "pagina_pdf": 20,
    "revisar": [
     "Endereço não identificado"
    ],
@@ -7478,11 +7691,11 @@
    "endereco": "",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 20,
+   "pagina_pdf": 21,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
-    "estac_bike",
+    "apoio_bike",
     "estacionamento",
     "refeicoes"
    ],
@@ -7518,7 +7731,7 @@
    "endereco": "Bairro da Palma",
    "observacoes": "PONTO DE APOIO WC",
    "credencial": false,
-   "pagina_pdf": 20,
+   "pagina_pdf": 21,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -7562,7 +7775,7 @@
    "endereco": "Contribuição Voluntária Sitio Nsa Ap da Porteira do Céu S/N - Sertãozinho",
    "observacoes": "hospedariadosperegrinos QT / TPL / VS",
    "credencial": false,
-   "pagina_pdf": 20,
+   "pagina_pdf": 21,
    "revisar": [
     "Preço não informado no PDF"
    ],
@@ -7610,7 +7823,7 @@
    "endereco": "Serra da Porteira do Céu Coma o pastelzinho de milho típico da região. de Borda da Mata/MG a Tocos do Moji/MG Pousada",
    "observacoes": "Manutenção de Bikes DBL/TPL/WC CL/VT",
    "credencial": false,
-   "pagina_pdf": 20,
+   "pagina_pdf": 21,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -7665,7 +7878,7 @@
    "endereco": "Zona Rural em frente capela da Porteira do Céu",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 20,
+   "pagina_pdf": 21,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -7706,7 +7919,7 @@
    "endereco": "Bairro Capinza *Visite a Igreja de São Francisco de Assis com a presença do Santíssimo.*",
    "observacoes": "PONTO DE APOIO Área para descanso WC",
    "credencial": false,
-   "pagina_pdf": 20,
+   "pagina_pdf": 21,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -7753,7 +7966,7 @@
    "endereco": "Zona Rural, Bairro Capinzal de Baixo Pousada",
    "observacoes": "Check in 12h Chek out 11h QT DBL/TPL/TV",
    "credencial": false,
-   "pagina_pdf": 20,
+   "pagina_pdf": 21,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -7804,7 +8017,7 @@
    "endereco": "Avenida Joaquim Bento da Silva,",
    "observacoes": "APTO DBL/ TPL",
    "credencial": false,
-   "pagina_pdf": 20,
+   "pagina_pdf": 21,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -7937,7 +8150,7 @@
    "endereco": "Avenida Joaquim Bento da Silva, 118, Centro",
    "observacoes": "QT TPL WC CL APTO/ SGL/DBL/ VS/ TV",
    "credencial": true,
-   "pagina_pdf": 21,
+   "pagina_pdf": 22,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -7991,7 +8204,7 @@
    "endereco": "Avenida Joaquim Bento da Silva, 75, Centro",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 21,
+   "pagina_pdf": 22,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8035,7 +8248,7 @@
    "endereco": "Rua José Tomas Cantuaria, 153, Centro",
    "observacoes": "QT TPL/ WC CL APTO/ SGL/DBL/ VS/ TV",
    "credencial": false,
-   "pagina_pdf": 21,
+   "pagina_pdf": 22,
    "revisar": [
     "Preço não informado no PDF"
    ],
@@ -8095,7 +8308,7 @@
    "endereco": "Avenida Joaquim Bento da Silva, 86, Centro",
    "observacoes": "PONTO DE APOIO tropical_sorveteriamg",
    "credencial": false,
-   "pagina_pdf": 21,
+   "pagina_pdf": 22,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8138,7 +8351,7 @@
    "endereco": "Avenida Joaquim Bento da Silva, 97, Centro",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 21,
+   "pagina_pdf": 22,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8176,7 +8389,7 @@
    "endereco": "Avenida Joaquim Bento da Silva, 23, Centro",
    "observacoes": "APTO/ SGL/DBL QT TPL /TV WC CL",
    "credencial": false,
-   "pagina_pdf": 21,
+   "pagina_pdf": 22,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8225,7 +8438,7 @@
    "endereco": "R Abrao Jose Jacinto Braga, 210",
    "observacoes": "APOIO PARA BIKE",
    "credencial": false,
-   "pagina_pdf": 21,
+   "pagina_pdf": 22,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [],
@@ -8261,7 +8474,7 @@
    "endereco": "Rua Simião Vicente Pereira, 74, Centro",
    "observacoes": "APTO/ QT DBL/ VT/ TV",
    "credencial": false,
-   "pagina_pdf": 21,
+   "pagina_pdf": 22,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8299,14 +8512,14 @@
      "movel": true
     }
    ],
-   "contato": "",
+   "contato": "Telefone",
    "email": "restauranteepizzariasabordacas@gmail.com",
    "site": "",
    "instagram": "sabordacasatocos",
-   "endereco": "Av. Joaquim Bento da Silva,75 - Centro",
+   "endereco": "Av. Joaquim Bento da Silva,75 - Centro Pousada",
    "observacoes": "PONTO DE APOIO WC",
    "credencial": false,
-   "pagina_pdf": 21,
+   "pagina_pdf": 22,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8378,11 +8591,11 @@
      "movel": true
     }
    ],
-   "contato": "Aline Silva / Telefone",
+   "contato": "Aline Silva",
    "email": "",
    "site": "",
    "instagram": "massoterapeuta.alinesilva",
-   "endereco": "Rua Geralda Maria da Silva, 33, Centro a natureza e aprecie a produção de morango. 22km de Tocos do Moji/MG para Estiva/MG Pousada",
+   "endereco": "Rua Geralda Maria da Silva, 33, Centro",
    "observacoes": "MASSOTERAPEUTA WC CL Massagens",
    "credencial": false,
    "pagina_pdf": 22,
@@ -8426,13 +8639,13 @@
    "endereco": "Fazenda Velha",
    "observacoes": "QT TPL/WC CL",
    "credencial": false,
-   "pagina_pdf": 22,
+   "pagina_pdf": 23,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
-    "apoio_bike",
     "banheiro_coletivo",
     "cafe",
+    "estac_bike",
     "estacionamento",
     "lavanderia",
     "quarto_triplo",
@@ -8466,16 +8679,16 @@
    "endereco": "Fazenda Velha",
    "observacoes": "QT TPL/Beliche/WC CL/ TV",
    "credencial": false,
-   "pagina_pdf": 22,
+   "pagina_pdf": 23,
    "revisar": [
     "Telefone não informado"
    ],
    "origem": "pdf_ed19",
    "comodidades": [
-    "apoio_bike",
     "banheiro_coletivo",
     "beliche",
     "cafe",
+    "estac_bike",
     "estacionamento",
     "lavanderia",
     "pix",
@@ -8520,7 +8733,7 @@
    "endereco": "Bairro Fazenda Velha",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 22,
+   "pagina_pdf": 23,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8562,7 +8775,7 @@
    "endereco": "Bairro da Fazenda Velha",
    "observacoes": "QT/ SGL/ DBL/ VT/ TV",
    "credencial": false,
-   "pagina_pdf": 22,
+   "pagina_pdf": 23,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8591,10 +8804,10 @@
    "ramal": "",
    "km_inicio": 129.6,
    "fora_trilha_km": null,
-   "preco_min": 150.0,
+   "preco_min": 170.0,
    "preco_max": null,
    "preco_apartir": true,
-   "preco_texto": "Diária a partir de: R$150,00",
+   "preco_texto": "Diária a partir de: | R$ 170,00",
    "incluso": "Incluso Jantar e café da manhã.",
    "telefones": [
     {
@@ -8603,14 +8816,14 @@
      "movel": true
     }
    ],
-   "contato": "Vilson / Atendimento 2ª a 6ª feira.",
+   "contato": "Vilson / Atendimento 2ª a 6ª feira. / Animas não permitido",
    "email": "pousadasaofrancisco.fv@gmail.com",
    "site": "",
    "instagram": "",
    "endereco": "",
-   "observacoes": "Pagamento $ ou PIX TPL/WC CL/ DBL/ APTO. TPL",
+   "observacoes": "Pagamento somente em TPL/WC CL/ DBL/ APTO. TPL",
    "credencial": false,
-   "pagina_pdf": 22,
+   "pagina_pdf": 23,
    "revisar": [
     "Endereço não identificado"
    ],
@@ -8662,7 +8875,7 @@
    "endereco": "Bairro Olaria",
    "observacoes": "QTO/ DBL/TPL/Beliche",
    "credencial": false,
-   "pagina_pdf": 23,
+   "pagina_pdf": 24,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8715,7 +8928,7 @@
    "endereco": "Rua Cristovão Chiaradia, s/n Pousada",
    "observacoes": "PONTO DE APOIO Refeições R$35,00",
    "credencial": false,
-   "pagina_pdf": 23,
+   "pagina_pdf": 24,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8758,7 +8971,7 @@
    "endereco": "Rua Julio Bueno Brandão, 62, Centro",
    "observacoes": "QTO - TPL/VT/VS/ APTO DBL/VT/AC",
    "credencial": false,
-   "pagina_pdf": 23,
+   "pagina_pdf": 24,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8805,7 +9018,7 @@
    "endereco": "Rua Salustiano Moura Leite",
    "observacoes": "QTO- SLG/ DBL/TPL/VS",
    "credencial": false,
-   "pagina_pdf": 23,
+   "pagina_pdf": 24,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8851,7 +9064,7 @@
    "endereco": "Praça Francisco Ribeiro Pereira, 164, 1° andar, Centro",
    "observacoes": "pousadapoka Serviço de apoio sob consulta APTO DBL/TPL/TV/VS/AC",
    "credencial": true,
-   "pagina_pdf": 23,
+   "pagina_pdf": 24,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8904,7 +9117,7 @@
    "endereco": "Rua Benedito Ribeiro Bueno, 38, Centro",
    "observacoes": "TPL / TV / VS",
    "credencial": false,
-   "pagina_pdf": 23,
+   "pagina_pdf": 24,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8949,7 +9162,7 @@
    "endereco": "Rua: José Pedro Simões Fo, 108 - Centro",
    "observacoes": "QT / SLG /DBL",
    "credencial": false,
-   "pagina_pdf": 23,
+   "pagina_pdf": 24,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8993,7 +9206,7 @@
    "endereco": "Av. Prefeito Gabriel Rosa,148 -Centro",
    "observacoes": "QT / SGL /DBL /TPL / TV / AC",
    "credencial": false,
-   "pagina_pdf": 23,
+   "pagina_pdf": 24,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9043,7 +9256,7 @@
    "endereco": "Praça Sagrado Coração de Jesus, 540, Boa Vista",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 23,
+   "pagina_pdf": 24,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9090,7 +9303,7 @@
    "endereco": "Rua Cristovão Chiaradia, 42, Centro",
    "observacoes": "PONTO DE APOIO Reparos / Peças Auto Socorro",
    "credencial": false,
-   "pagina_pdf": 23,
+   "pagina_pdf": 24,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9128,7 +9341,7 @@
    "endereco": "Av. Prefeito Gabriel Rosa, 256 - Centro",
    "observacoes": "Apoio de Bikes Reparos / peças Auto Socorro",
    "credencial": false,
-   "pagina_pdf": 24,
+   "pagina_pdf": 25,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9171,7 +9384,7 @@
    "endereco": "Rua Cornélio Vernizzi, 315, Planalto",
    "observacoes": "APTO DBL - TPL / TV /VS/ AC * SERVIÇO DE APOIO SOB CONSULTA",
    "credencial": true,
-   "pagina_pdf": 24,
+   "pagina_pdf": 25,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9223,7 +9436,7 @@
    "endereco": "Bairro Espraiado",
    "observacoes": "QTO/ DBL/TPL/WC CL/ TV/ VT APTO/ TPL / TV /VS",
    "credencial": false,
-   "pagina_pdf": 24,
+   "pagina_pdf": 25,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9279,7 +9492,7 @@
    "endereco": "Rua Cornélio Vernizzi, 453, Centro",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 24,
+   "pagina_pdf": 25,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9319,7 +9532,7 @@
    "endereco": "Bairro Taperas",
    "observacoes": "APTO- SLG/DBL/ TPL / TV/AC/FB",
    "credencial": false,
-   "pagina_pdf": 24,
+   "pagina_pdf": 25,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9376,7 +9589,7 @@
    "endereco": "Estrada Taperas, s/n - Taperas",
    "observacoes": "QT / SGL/DBL/TPL/TV/VT/FB",
    "credencial": false,
-   "pagina_pdf": 24,
+   "pagina_pdf": 25,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9427,7 +9640,7 @@
    "endereco": "Estrada Estiva - Boa Vista/ Taperas 19km de Estiva/MG para Consolação/MG Pousada",
    "observacoes": "TPL/ Beliche",
    "credencial": false,
-   "pagina_pdf": 24,
+   "pagina_pdf": 25,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9473,7 +9686,7 @@
    "endereco": "Bairro do Caçador",
    "observacoes": "PONTO DE APOIO Caldo de cana/ coco gelado Sanduiche natural Salada de fruta",
    "credencial": false,
-   "pagina_pdf": 24,
+   "pagina_pdf": 25,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9512,7 +9725,7 @@
    "endereco": "Comida VEGANA e VEGETARIANA Candido Marques Oliveira ,151,ao lado do portal da entrada da cidade.",
    "observacoes": "PONTO DE APOIO",
    "credencial": true,
-   "pagina_pdf": 24,
+   "pagina_pdf": 25,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9558,7 +9771,7 @@
    "endereco": "Bairro Caçador",
    "observacoes": "PONTO DE APOIO Lanches",
    "credencial": false,
-   "pagina_pdf": 25,
+   "pagina_pdf": 26,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9598,7 +9811,7 @@
    "endereco": "Rua Ananias Cândido de Almeida, 15, Centro",
    "observacoes": "APTO/ SGL/DBL/ TPL Flat SLG/DBL / TPL",
    "credencial": false,
-   "pagina_pdf": 25,
+   "pagina_pdf": 26,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9648,7 +9861,7 @@
    "endereco": "Rua Ananias Candido de Almeida, 27, Centro",
    "observacoes": "QT / SGL/ TPL WCCL/ TV",
    "credencial": false,
-   "pagina_pdf": 25,
+   "pagina_pdf": 26,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9692,7 +9905,7 @@
    "endereco": "Rua Lazaro Pereira , 57 - Centro",
    "observacoes": "TV/VT/FB/TV APTO/SGL/DBL/TPL",
    "credencial": false,
-   "pagina_pdf": 25,
+   "pagina_pdf": 26,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9746,7 +9959,7 @@
    "endereco": "Praça José Pinto de Oliveira,",
    "observacoes": "PONTO DE APOIO jeitin_mineiro_",
    "credencial": false,
-   "pagina_pdf": 25,
+   "pagina_pdf": 26,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9772,10 +9985,10 @@
    "ramal": "",
    "km_inicio": 160.4,
    "fora_trilha_km": null,
-   "preco_min": 130.0,
+   "preco_min": 150.0,
    "preco_max": null,
-   "preco_apartir": false,
-   "preco_texto": "Diária de: R$ 130,00",
+   "preco_apartir": true,
+   "preco_texto": "Diária a partir: | R$ 150,00",
    "incluso": "Incluso Jantar e Café da manhã.",
    "telefones": [
     {
@@ -9791,7 +10004,7 @@
    "endereco": "Praça da Matriz, 15 (em frente a torre da Igreja N. S. Consolação)",
    "observacoes": "QT TPL/ WC CL",
    "credencial": false,
-   "pagina_pdf": 25,
+   "pagina_pdf": 26,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9837,7 +10050,7 @@
    "endereco": "Praça Maria Augusta Carvalho, 13, Centro",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 25,
+   "pagina_pdf": 26,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9877,7 +10090,7 @@
    "endereco": "Rua Custódio Correia de Carvalho, SN, Vila Santa Terezinha",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 25,
+   "pagina_pdf": 26,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9924,7 +10137,7 @@
    "endereco": "Sítio dos Ferreiras. Estrada Rural. Bairro dos Ferreiras 21km de Consolação/MG para Paraisópolis/MG",
    "observacoes": "QT TPL/ WC CL",
    "credencial": false,
-   "pagina_pdf": 25,
+   "pagina_pdf": 26,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -9977,7 +10190,7 @@
    "endereco": "",
    "observacoes": "QT TPL/Beliche",
    "credencial": false,
-   "pagina_pdf": 26,
+   "pagina_pdf": 27,
    "revisar": [
     "Endereço não identificado"
    ],
@@ -10007,10 +10220,10 @@
    "ramal": "",
    "km_inicio": 167.2,
    "fora_trilha_km": 0.06,
-   "preco_min": 140.0,
-   "preco_max": null,
-   "preco_apartir": true,
-   "preco_texto": "Diária a partir de: R$140,00",
+   "preco_min": 150.0,
+   "preco_max": 180.0,
+   "preco_apartir": false,
+   "preco_texto": "Diária de: R$ 150,00 | a R$ 180,00",
    "incluso": "Incluso Jantar e Café da manhã.",
    "telefones": [
     {
@@ -10026,7 +10239,7 @@
    "endereco": "",
    "observacoes": "QTO SGL/ DBL/TPL/WC CL/TV",
    "credencial": false,
-   "pagina_pdf": 26,
+   "pagina_pdf": 27,
    "revisar": [
     "Endereço não identificado"
    ],
@@ -10083,7 +10296,7 @@
    "endereco": "",
    "observacoes": "QTO/ DBL/TPL/TV/FB",
    "credencial": false,
-   "pagina_pdf": 26,
+   "pagina_pdf": 27,
    "revisar": [
     "Endereço não identificado"
    ],
@@ -10134,7 +10347,7 @@
    "endereco": "Estrada Municipal Bairro dos Jacintos, Casa",
    "observacoes": "Apoio para Bikes QT/ TLP/ WC CL / TV / VT",
    "credencial": false,
-   "pagina_pdf": 26,
+   "pagina_pdf": 27,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10184,7 +10397,7 @@
    "endereco": "Bairro Rural dos Jacintos",
    "observacoes": "QT/ SGL/DBL/TLP/BELICHE WC CL/TV",
    "credencial": false,
-   "pagina_pdf": 26,
+   "pagina_pdf": 27,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10235,7 +10448,7 @@
    "endereco": "Bairro Rural Jacintos, 8 km após Consolação",
    "observacoes": "QT/ TLP/ WC CL/TV/VT",
    "credencial": false,
-   "pagina_pdf": 26,
+   "pagina_pdf": 27,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10290,7 +10503,7 @@
    "endereco": "Zona Rural - Bairro Pedra Branca",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 26,
+   "pagina_pdf": 27,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10313,15 +10526,20 @@
    "ramal": "",
    "km_inicio": 171.0,
    "fora_trilha_km": null,
-   "preco_min": 50.0,
+   "preco_min": 150.0,
    "preco_max": null,
    "preco_apartir": false,
-   "preco_texto": "Diária de: R$ 50,00",
-   "incluso": "",
+   "preco_texto": "Diária de: R$ 150,00",
+   "incluso": "Incluso Jantar e Café da manhã.",
    "telefones": [
     {
-     "numero": "(35) 99983-8054",
+     "numero": "(35) 9998-3804",
      "whatsapp": false,
+     "movel": false
+    },
+    {
+     "numero": "(11) 94002-2627",
+     "whatsapp": true,
      "movel": true
     }
    ],
@@ -10332,15 +10550,16 @@
    "endereco": "Bairro Pedra Branca",
    "observacoes": "QT/ TLP/WC CL/ TV",
    "credencial": false,
-   "pagina_pdf": 26,
+   "pagina_pdf": 27,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
+    "apoio_bike",
     "banheiro_coletivo",
     "cafe",
     "cartao",
-    "estac_bike",
     "estacionamento",
+    "lavanderia",
     "quarto_triplo",
     "refeicoes",
     "tv",
@@ -10378,7 +10597,7 @@
    "endereco": "Bairro do Machadão",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 26,
+   "pagina_pdf": 27,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10419,7 +10638,7 @@
    "endereco": "Bairro do Machadão",
    "observacoes": "PONTO DE APOIO Refeição R$20,00",
    "credencial": false,
-   "pagina_pdf": 26,
+   "pagina_pdf": 27,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10460,10 +10679,8 @@
    "endereco": "Estrada do Machadão, 37660-000",
    "observacoes": "QT SLG/DBL/TPL/AC setaamarela.oficial",
    "credencial": true,
-   "pagina_pdf": 27,
-   "revisar": [
-    "cidade herdada — confirmar"
-   ],
+   "pagina_pdf": 28,
+   "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
     "ar_condicionado",
@@ -10513,10 +10730,8 @@
    "endereco": "Acesso Sitio Machadão , SN - Junco",
    "observacoes": "VS QT /DBL /TPL",
    "credencial": false,
-   "pagina_pdf": 27,
-   "revisar": [
-    "cidade herdada — confirmar"
-   ],
+   "pagina_pdf": 28,
+   "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
     "cafe",
@@ -10567,7 +10782,7 @@
    "endereco": "Trav. José Dias de Medeiros, 122, Alto da Gloria, a 400mts da Praça Central",
    "observacoes": "APTO- DBL/TPL /VS/TV",
    "credencial": false,
-   "pagina_pdf": 27,
+   "pagina_pdf": 28,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10619,7 +10834,7 @@
    "endereco": "Rua Da Glória, 37",
    "observacoes": "QTO - TPL/Beliche/WC CL/VS casahostel37_caminhodafe",
    "credencial": false,
-   "pagina_pdf": 27,
+   "pagina_pdf": 28,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10671,7 +10886,7 @@
    "endereco": "Rua Da Glória, 36",
    "observacoes": "QTO - TPL/Beliche/WC CL/VS",
    "credencial": false,
-   "pagina_pdf": 27,
+   "pagina_pdf": 28,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10719,7 +10934,7 @@
    "endereco": "Rua Cristovam Chiaradia, 102",
    "observacoes": "QT TPL/WC CL/TV",
    "credencial": false,
-   "pagina_pdf": 27,
+   "pagina_pdf": 28,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10764,7 +10979,7 @@
    "endereco": "Rua Monsenhor Dutra, 20",
    "observacoes": "QTO - TPL/Beliche/WC CL",
    "credencial": false,
-   "pagina_pdf": 27,
+   "pagina_pdf": 28,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10808,7 +11023,7 @@
    "endereco": "Rua Dr Simões de Almeida, 334",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 27,
+   "pagina_pdf": 28,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10854,7 +11069,7 @@
    "endereco": "Rua Sete de Setembro, 290, Centro",
    "observacoes": "QT/ VS/ WC CL APTO/ DBL",
    "credencial": false,
-   "pagina_pdf": 28,
+   "pagina_pdf": 29,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10909,7 +11124,7 @@
    "endereco": "Rua: Cel. Francisco Granado -",
    "observacoes": "QT / SGL /DBL /TPL/VS",
    "credencial": false,
-   "pagina_pdf": 28,
+   "pagina_pdf": 29,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -10958,7 +11173,7 @@
    "endereco": "Rua Marechal Deodoro, 175, Centro",
    "observacoes": "APTO/ SGL/DBL/ TPL TV/VS/FB",
    "credencial": true,
-   "pagina_pdf": 28,
+   "pagina_pdf": 29,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11009,7 +11224,7 @@
    "endereco": "Rua: Duque de Caxias , 520 - Centro",
    "observacoes": "PONTO DE APOIO WC",
    "credencial": false,
-   "pagina_pdf": 28,
+   "pagina_pdf": 29,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11049,7 +11264,7 @@
    "endereco": "Travessa Frei Caetano, 293",
    "observacoes": "QTO - DBL/TPL/WC CL/ VT/VS APTO - TPL/VS",
    "credencial": false,
-   "pagina_pdf": 28,
+   "pagina_pdf": 29,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11099,7 +11314,7 @@
    "endereco": "Rua Fernando Soane Gomes, 98, Centro",
    "observacoes": "QTO - TPL/VT",
    "credencial": false,
-   "pagina_pdf": 28,
+   "pagina_pdf": 29,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11146,7 +11361,7 @@
    "endereco": "Rua Duque de Caxias, 177, Centro",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 28,
+   "pagina_pdf": 29,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11187,7 +11402,7 @@
    "endereco": "Rua Bueno de Paiva, 332, Centro",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 28,
+   "pagina_pdf": 29,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11233,7 +11448,7 @@
    "endereco": "Praça Coronel José Vieira, 668",
    "observacoes": "PONTO DE APOIO Grupos acima de 20 pessoas avisar com antecedência.",
    "credencial": false,
-   "pagina_pdf": 29,
+   "pagina_pdf": 30,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11274,7 +11489,7 @@
    "endereco": "Praça Coronel José Vieira, 119 B, Centro",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 29,
+   "pagina_pdf": 30,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11314,7 +11529,7 @@
    "endereco": "Rua São José, 414, Centro",
    "observacoes": "PONTO DE APOIO Lavagem e manutenção de óculos. WC CL",
    "credencial": false,
-   "pagina_pdf": 29,
+   "pagina_pdf": 30,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11353,7 +11568,7 @@
    "endereco": "Rua Sete de Setembro, 120",
    "observacoes": "DBL/TPL/WC CL/ TV Apto TPL",
    "credencial": false,
-   "pagina_pdf": 29,
+   "pagina_pdf": 30,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11399,7 +11614,7 @@
    "endereco": "Travessa Frei Caetano, 337, Centro",
    "observacoes": "SLG / DBL / TPL WC CL / TV / VS",
    "credencial": true,
-   "pagina_pdf": 29,
+   "pagina_pdf": 30,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11455,7 +11670,7 @@
    "endereco": "Travessa Sebastião José de Barros,261 - Centro",
    "observacoes": "PONTO DE APOIO WC",
    "credencial": false,
-   "pagina_pdf": 29,
+   "pagina_pdf": 30,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11498,7 +11713,7 @@
    "endereco": "Rua Coronel Francisco Granado, 1.125",
    "observacoes": "PONTO DE APOIO Bicicletaria / Cafeteria Fisioterapia / Acessórios",
    "credencial": false,
-   "pagina_pdf": 29,
+   "pagina_pdf": 30,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11540,7 +11755,7 @@
    "endereco": "Rua Duque de Caxias , 684 A, Centro",
    "observacoes": "WC CL / VS / FB /TV APTO/ SLG / DBL / TPL / VT",
    "credencial": false,
-   "pagina_pdf": 29,
+   "pagina_pdf": 30,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11603,7 +11818,7 @@
    "endereco": "Praça Getúlio Vargas, 149, Centro",
    "observacoes": "pousadadapracajandiramg APTO/ SGL/DBL/ TPL TV/VT/VS/FB",
    "credencial": true,
-   "pagina_pdf": 29,
+   "pagina_pdf": 30,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11656,7 +11871,7 @@
    "endereco": "Travessia frei Caetano , 356, Centro",
    "observacoes": "TPL / WC CL / AC",
    "credencial": false,
-   "pagina_pdf": 30,
+   "pagina_pdf": 31,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11701,7 +11916,7 @@
    "endereco": "Praça Getúlio Vargas, 99",
    "observacoes": "PONTO DE APOIO Panificadora e confeitaria",
    "credencial": false,
-   "pagina_pdf": 30,
+   "pagina_pdf": 31,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11739,7 +11954,7 @@
    "endereco": "Praça Getulio Vargas, 66, Centro",
    "observacoes": "PONTO DE APOIO Menu peregrino",
    "credencial": false,
-   "pagina_pdf": 30,
+   "pagina_pdf": 31,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11782,7 +11997,7 @@
    "endereco": "Praça Presidente Vargas, 17, Centro",
    "observacoes": "APTO/ SGL/DBL/ TPL TV/VT",
    "credencial": false,
-   "pagina_pdf": 30,
+   "pagina_pdf": 31,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11834,7 +12049,7 @@
    "endereco": "Rua São José, 397",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 30,
+   "pagina_pdf": 31,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11877,7 +12092,7 @@
    "endereco": "Rua Silviano Brandão, 698",
    "observacoes": "DBL/TPL/WC CL/TV/VS",
    "credencial": false,
-   "pagina_pdf": 30,
+   "pagina_pdf": 31,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11925,7 +12140,7 @@
    "endereco": "Rua Santos Dumont, 79, Centro",
    "observacoes": "PONTO DE APOIO Horário: 19h as 00h",
    "credencial": false,
-   "pagina_pdf": 30,
+   "pagina_pdf": 31,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -11964,7 +12179,7 @@
    "endereco": "Travessa Álvaro Augusto de Almeida,159 - Centro",
    "observacoes": "QT",
    "credencial": false,
-   "pagina_pdf": 30,
+   "pagina_pdf": 31,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12010,7 +12225,7 @@
    "endereco": "Rua Silvano Brandão, 712, Centro",
    "observacoes": "QTO - TPL/WC CL/VS APTO - TPL/VS",
    "credencial": false,
-   "pagina_pdf": 30,
+   "pagina_pdf": 31,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12036,7 +12251,7 @@
    "km_pdf": 134.9,
    "ramal": "",
    "km_inicio": 182.1,
-   "fora_trilha_km": 0.0012,
+   "fora_trilha_km": 0.12,
    "preco_min": 140.0,
    "preco_max": 180.0,
    "preco_apartir": false,
@@ -12055,11 +12270,12 @@
    "instagram": "",
    "endereco": "Juscelino kubitschek , 296 - Centro",
    "observacoes": "QT / DBL/ TPL/VS",
-   "credencial": false,
-   "pagina_pdf": 30,
+   "credencial": true,
+   "pagina_pdf": 31,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
+    "credencial",
     "estac_bike",
     "pix",
     "quarto_duplo",
@@ -12099,7 +12315,7 @@
    "endereco": "Rua: Silviano Brandão , 821-Centro",
    "observacoes": "QT / DBL / TPL / TV /VS",
    "credencial": false,
-   "pagina_pdf": 31,
+   "pagina_pdf": 32,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12150,7 +12366,7 @@
    "endereco": "Rua Antonio Benedito Lopes Ribeiro, 147, Residencial Paraíso",
    "observacoes": "Apoio de Bikes Reparos/ peças/ auto socorro",
    "credencial": false,
-   "pagina_pdf": 31,
+   "pagina_pdf": 32,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12193,7 +12409,7 @@
    "endereco": "Av. Egidio dias de Carvalho, 717, Alto dos Fernandes",
    "observacoes": "PONTO DE APOIO WC",
    "credencial": false,
-   "pagina_pdf": 31,
+   "pagina_pdf": 32,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12233,7 +12449,7 @@
    "endereco": "Rua Capitão Antônio A. de Almeida,",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 31,
+   "pagina_pdf": 32,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12273,7 +12489,7 @@
    "endereco": "Rua Capitão Antonio Augusto de Almeida,",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 31,
+   "pagina_pdf": 32,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12314,7 +12530,7 @@
    "endereco": "Lavapés, 598",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 31,
+   "pagina_pdf": 32,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12353,7 +12569,7 @@
    "endereco": "Rua José Lopes Palma, 80, Residencial Paraíso",
    "observacoes": "QTO - TPL/BELICHE/VT",
    "credencial": false,
-   "pagina_pdf": 31,
+   "pagina_pdf": 32,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12400,7 +12616,7 @@
    "endereco": "Rua Capitão Antonio Augusto de Almeida,",
    "observacoes": "AC /TV / FLAT APTO / SGL / DBL / TPL",
    "credencial": false,
-   "pagina_pdf": 31,
+   "pagina_pdf": 32,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12447,7 +12663,7 @@
    "endereco": "Rua Avelino Ribeiro 140, Centro",
    "observacoes": "TV / VT/ VS APTO / SGL / DBL / TPL",
    "credencial": false,
-   "pagina_pdf": 31,
+   "pagina_pdf": 32,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12497,7 +12713,7 @@
    "endereco": "Av. Guarda Mor Carneiro, 310, Sala A",
    "observacoes": "PONTO DE APOIO Serviços de Guincho e Locadora de veículos",
    "credencial": false,
-   "pagina_pdf": 31,
+   "pagina_pdf": 32,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12537,10 +12753,8 @@
    "endereco": "Av. Egidio Dias de Carvalho, 1336, Bairro Goiabal / 4 km do Centro da cidade",
    "observacoes": "TPL/ WCCL",
    "credencial": true,
-   "pagina_pdf": 32,
-   "revisar": [
-    "cidade herdada — confirmar"
-   ],
+   "pagina_pdf": 33,
+   "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
     "banheiro_coletivo",
@@ -12587,10 +12801,8 @@
    "endereco": "Estrada Otávio Pereira de Andrade, 1.500",
    "observacoes": "APTO/ SGL/DBL TPL/TV",
    "credencial": true,
-   "pagina_pdf": 32,
-   "revisar": [
-    "cidade herdada — confirmar"
-   ],
+   "pagina_pdf": 33,
+   "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
     "banheiro_privativo",
@@ -12641,9 +12853,8 @@
    "endereco": "",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 32,
+   "pagina_pdf": 33,
    "revisar": [
-    "cidade herdada — confirmar",
     "Endereço não identificado"
    ],
    "origem": "pdf_ed19",
@@ -12689,10 +12900,8 @@
    "endereco": "Bairro das Areas. Próximo a Igreja São Benedito",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 32,
-   "revisar": [
-    "cidade herdada — confirmar"
-   ],
+   "pagina_pdf": 33,
+   "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
     "cafe",
@@ -12737,10 +12946,8 @@
    "endereco": "Estrada Municipal Paraisópolis/Canta Galo 18km de Paraisópolis/MG para o Bairro do Canta Galo - São Bento do Sapucaí/SP Pousada",
    "observacoes": "PONTO DE APOIO Atendimento de Quarta a Domingo das 07:30h as 18:00h",
    "credencial": false,
-   "pagina_pdf": 32,
-   "revisar": [
-    "cidade herdada — confirmar"
-   ],
+   "pagina_pdf": 33,
+   "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
     "cafe",
@@ -12749,6 +12956,52 @@
     "wifi"
    ],
    "tipo_acomodacao": ""
+  },
+  {
+   "id": "h44d3a1fcdb",
+   "nome": "Pousada Maria Raquel",
+   "municipio": "Canta Galo (São Bento do Sapucaí)",
+   "uf": "SP",
+   "tipo": "hospedagem",
+   "categoria": "Pousada",
+   "km_pdf": 117.0,
+   "ramal": "",
+   "km_inicio": 200.0,
+   "fora_trilha_km": null,
+   "preco_min": 160.0,
+   "preco_max": 180.0,
+   "preco_apartir": false,
+   "preco_texto": "Diária de : R$ 160,00 | a R$ 180,00",
+   "incluso": "",
+   "telefones": [
+    {
+     "numero": "(12) 99642-7334",
+     "whatsapp": true,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "pousadamariaraquel30@gmail.com",
+   "site": "",
+   "instagram": "",
+   "endereco": "Estrada Mun. José Rodrigues da Silva ,1306- Cantagalo",
+   "observacoes": "QT/TPL",
+   "credencial": false,
+   "pagina_pdf": 33,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "cafe",
+    "escalda_pes",
+    "estac_bike",
+    "estacionamento",
+    "lavanderia",
+    "pix",
+    "quarto_triplo",
+    "refeicoes",
+    "wifi"
+   ],
+   "tipo_acomodacao": "Pousada"
   },
   {
    "id": "h439f7b119d",
@@ -12780,7 +13033,7 @@
    "endereco": "",
    "observacoes": "QT TPL WC CL / TV",
    "credencial": false,
-   "pagina_pdf": 32,
+   "pagina_pdf": 33,
    "revisar": [
     "Endereço não identificado"
    ],
@@ -12828,7 +13081,7 @@
    "endereco": "Bairro Cantagalo - Estrada Rural do Cantagalo, s/n, São Bento do Sapucaí/SP",
    "observacoes": "QT TPL/WC CL/ TV",
    "credencial": false,
-   "pagina_pdf": 32,
+   "pagina_pdf": 33,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12857,9 +13110,9 @@
    "km_inicio": 199.0,
    "fora_trilha_km": null,
    "preco_min": 140.0,
-   "preco_max": 160.0,
+   "preco_max": null,
    "preco_apartir": false,
-   "preco_texto": "Diária de : R$ 140,00 | a R$ 160,00",
+   "preco_texto": "Diária de : R$ 140,00",
    "incluso": "",
    "telefones": [
     {
@@ -12875,7 +13128,7 @@
    "endereco": "Estrada Cassilda Maria Alves,",
    "observacoes": "QT / SLG",
    "credencial": false,
-   "pagina_pdf": 32,
+   "pagina_pdf": 33,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12915,14 +13168,14 @@
      "movel": true
     }
    ],
-   "contato": "Aline / 07 km do Bairro do",
+   "contato": "Aline / 07 km do Bairro do / Telefone",
    "email": "recantogalodeouro.cantagalo@gmail.com",
    "site": "",
    "instagram": "",
-   "endereco": "São Bento do Sapucaí a Luminosa Bairro de Brazópolis",
+   "endereco": "São Bento do Sapucaí a Luminosa Bairro de Brazópolis Pousada",
    "observacoes": "QT DBL/Beliche/WC CL/ TV Flat TPL Galo",
    "credencial": false,
-   "pagina_pdf": 32,
+   "pagina_pdf": 34,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -12973,7 +13226,7 @@
    "endereco": "Estrada Lourdes Pereira Rosa Barros , s/n - Luminosa",
    "observacoes": "PONTO DE APOIO WC",
    "credencial": false,
-   "pagina_pdf": 33,
+   "pagina_pdf": 34,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13012,7 +13265,7 @@
    "endereco": "Estrada Lurdes Pereira Rosa Barros",
    "observacoes": "PONTO DE APOIO WC",
    "credencial": false,
-   "pagina_pdf": 33,
+   "pagina_pdf": 34,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13054,7 +13307,7 @@
    "endereco": "Rua José Albano, 332 - Luminosa",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 33,
+   "pagina_pdf": 34,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13092,7 +13345,7 @@
    "endereco": "",
    "observacoes": "QT TPL - WC CL / VS/FB APTO/ SGL /DBL/ TPL",
    "credencial": false,
-   "pagina_pdf": 33,
+   "pagina_pdf": 34,
    "revisar": [
     "Endereço não identificado"
    ],
@@ -13152,7 +13405,7 @@
    "endereco": "Rua José Albano, 306 - Luminosa",
    "observacoes": "Refeições de R$22,00 a R$38,00 QT DBL - TPL / WC CL APTO DBL - TPL QDL",
    "credencial": false,
-   "pagina_pdf": 33,
+   "pagina_pdf": 34,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13201,7 +13454,7 @@
    "endereco": "Rua José Albano, 184, Luminosa",
    "observacoes": "QT/SLG/DBL - TPL / WC CL",
    "credencial": false,
-   "pagina_pdf": 33,
+   "pagina_pdf": 34,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13247,7 +13500,7 @@
    "endereco": "Rua Sebastião Pereira Serpa, 185, Luminosa",
    "observacoes": "APTO SGL / QT TPL - WC CL TV / VT @pousadaserrademinas",
    "credencial": false,
-   "pagina_pdf": 33,
+   "pagina_pdf": 34,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13296,7 +13549,7 @@
    "endereco": "(35) 99710-3779",
    "observacoes": "PONTO DE APOIO WCCL",
    "credencial": false,
-   "pagina_pdf": 33,
+   "pagina_pdf": 34,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13337,7 +13590,7 @@
    "endereco": "Rua Euclides Cintra - Luminosa",
    "observacoes": "VT / $ casadafamilia.luminosa",
    "credencial": false,
-   "pagina_pdf": 33,
+   "pagina_pdf": 34,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13380,13 +13633,13 @@
    "endereco": "Rua Sebtasião Pereira Serpa,",
    "observacoes": "QT DBL/WCCL Horário: 04h as 07hs 19h as 21h",
    "credencial": false,
-   "pagina_pdf": 33,
+   "pagina_pdf": 35,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
+    "apoio_bike",
     "banheiro_coletivo",
     "cafe",
-    "estac_bike",
     "lavanderia",
     "quarto_duplo",
     "refeicoes",
@@ -13424,14 +13677,14 @@
    "endereco": "Rua José Albano, s/n - Centro de Luminosa",
    "observacoes": "QT SGL/DBL/TPL/ BELICHE/VS/ WC CL",
    "credencial": false,
-   "pagina_pdf": 34,
+   "pagina_pdf": 35,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
-    "apoio_bike",
     "banheiro_coletivo",
     "beliche",
     "cafe",
+    "estac_bike",
     "estacionamento",
     "lavanderia",
     "quarto_duplo",
@@ -13473,7 +13726,7 @@
    "endereco": "Rua José Albano, Centro",
    "observacoes": "pousada_bellavista_oficial QT SGL/ BELICHE/VS/ WC CL",
    "credencial": false,
-   "pagina_pdf": 34,
+   "pagina_pdf": 35,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13521,7 +13774,7 @@
    "endereco": "Rua Sebastião Pereira Serpa, SN",
    "observacoes": "Contato somente via WhatsApp QT DBL - TPL / TV/ VS/ WC CL",
    "credencial": false,
-   "pagina_pdf": 34,
+   "pagina_pdf": 35,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13550,15 +13803,20 @@
    "ramal": "",
    "km_inicio": 206.0,
    "fora_trilha_km": null,
-   "preco_min": 110.0,
-   "preco_max": 140.0,
+   "preco_min": 120.0,
+   "preco_max": 150.0,
    "preco_apartir": false,
-   "preco_texto": "Diária de: R$ 110,00 | a R$ 140,00",
-   "incluso": "Incluso café da manhã",
+   "preco_texto": "Diária de: R$ 120,00 | a R$ 150,00",
+   "incluso": "Incluso jantar e café da manhã",
    "telefones": [
     {
      "numero": "(35) 99733-0145",
      "whatsapp": true,
+     "movel": true
+    },
+    {
+     "numero": "(35) 99129-3502",
+     "whatsapp": false,
      "movel": true
     }
    ],
@@ -13569,7 +13827,7 @@
    "endereco": "Praça José Bento, 129 - Luminosa",
    "observacoes": "QT /SGL /DBL / TPL / TV",
    "credencial": false,
-   "pagina_pdf": 34,
+   "pagina_pdf": 35,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13580,6 +13838,7 @@
     "quarto_duplo",
     "quarto_individual",
     "quarto_triplo",
+    "refeicoes",
     "tv",
     "wifi"
    ],
@@ -13615,7 +13874,7 @@
    "endereco": "Praça José Bento, 105",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 34,
+   "pagina_pdf": 35,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13655,7 +13914,7 @@
    "endereco": "",
    "observacoes": "MASSAGEM E ESCALDA PÉS WC CL",
    "credencial": false,
-   "pagina_pdf": 34,
+   "pagina_pdf": 35,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13702,7 +13961,7 @@
    "endereco": "Praça José Bento, s/n - Luminosa",
    "observacoes": "QT",
    "credencial": false,
-   "pagina_pdf": 34,
+   "pagina_pdf": 35,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13747,7 +14006,7 @@
    "endereco": "Praça José Bento, 188",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 34,
+   "pagina_pdf": 35,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13772,7 +14031,7 @@
    "preco_min": 95.0,
    "preco_max": 110.0,
    "preco_apartir": false,
-   "preco_texto": "Diária de: R$ 95,00 Vigínia/Sandra | a R$ 110,00 Incluso Café da Manhã",
+   "preco_texto": "Diária de: R$ 95,00 Vigínia/Sandra | a R$ 110,00",
    "incluso": "",
    "telefones": [
     {
@@ -13781,14 +14040,14 @@
      "movel": true
     }
    ],
-   "contato": "",
+   "contato": "Incluso Café da Manhã",
    "email": "reservaspousadadalua@gmail.com",
    "site": "",
    "instagram": "",
    "endereco": "Rua Francisco Morato, 37 ( Saída Luminosa )",
    "observacoes": "QT DBL/ TPL/BELICHE TV/VS/ WC CL APTO SLG/DBL/TPL/ VS",
    "credencial": false,
-   "pagina_pdf": 34,
+   "pagina_pdf": 35,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13846,7 +14105,7 @@
    "endereco": "Estrada Valentins, 9999, Bairro Valentins",
    "observacoes": "QT/Beliche/ WC CL APTO SLG/DBL/ TPL/Beliche/VS",
    "credencial": false,
-   "pagina_pdf": 34,
+   "pagina_pdf": 35,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13879,10 +14138,10 @@
    "ramal": "",
    "km_inicio": 208.2,
    "fora_trilha_km": null,
-   "preco_min": 150.0,
-   "preco_max": 180.0,
+   "preco_min": 180.0,
+   "preco_max": 250.0,
    "preco_apartir": false,
-   "preco_texto": "Diária de: R$ 150,00 Mara | a R$ 180,00 Wesley",
+   "preco_texto": "Diária de: R$ 180,00 Mara | a R$ 250,00 Wesley",
    "incluso": "Incluso Jantar e Café da manhã.",
    "telefones": [
     {
@@ -13903,7 +14162,7 @@
    "endereco": "",
    "observacoes": "$ Flat/ TPL/ VS",
    "credencial": false,
-   "pagina_pdf": 35,
+   "pagina_pdf": 36,
    "revisar": [
     "Endereço não identificado"
    ],
@@ -13957,7 +14216,7 @@
    "endereco": "Bairro Valentinas, entrada dos Quilombo",
    "observacoes": "$ QT TPL/ WC CL / TV/ VS",
    "credencial": false,
-   "pagina_pdf": 35,
+   "pagina_pdf": 36,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -13987,10 +14246,10 @@
    "ramal": "",
    "km_inicio": 210.0,
    "fora_trilha_km": null,
-   "preco_min": 130.0,
-   "preco_max": null,
+   "preco_min": 150.0,
+   "preco_max": 180.0,
    "preco_apartir": false,
-   "preco_texto": "Diária R$ 130,00",
+   "preco_texto": "Diária de : R$ 150,00 | a R$ 180,00",
    "incluso": "Incluso Jantar e Café da manhã",
    "telefones": [
     {
@@ -14006,7 +14265,7 @@
    "endereco": "Bairro Valentins , SN - Luminosa",
    "observacoes": "VS QT / DBL/TPL",
    "credencial": false,
-   "pagina_pdf": 35,
+   "pagina_pdf": 36,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14059,7 +14318,7 @@
    "endereco": "Paiolzinho 3 , s/n- Valentins",
    "observacoes": "QT / SGL /DBL /TPL / VT /",
    "credencial": false,
-   "pagina_pdf": 35,
+   "pagina_pdf": 36,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14108,7 +14367,7 @@
    "endereco": "Estrada Bairro Quilombo",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 35,
+   "pagina_pdf": 36,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14149,7 +14408,7 @@
    "endereco": "Estrada Bairro do Quilombo",
    "observacoes": "QT/DBL/TPL/Beliche APTO/ DBL",
    "credencial": false,
-   "pagina_pdf": 35,
+   "pagina_pdf": 36,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14196,7 +14455,7 @@
    "endereco": "Bairro Quilombo Oferecemos translado entre o Hotel e o Caminho da Fé - GRATUITAMENTE. Consulte atendimento para solicitar o translado",
    "observacoes": "QT - DBL/ TPL/ WC CL",
    "credencial": false,
-   "pagina_pdf": 35,
+   "pagina_pdf": 36,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14247,7 +14506,7 @@
    "endereco": "Serra da Luminosa, Bairro do Quilombo",
    "observacoes": "QT/ APTO/ TPL/ WC CL",
    "credencial": false,
-   "pagina_pdf": 35,
+   "pagina_pdf": 36,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14294,7 +14553,7 @@
    "endereco": "Serra da Luminosa, Bairro do Quilombo 21 km da Luminosa Bairro de Brazópolis a Campista Bairro de Campos do Jordão Pousada",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 36,
+   "pagina_pdf": 37,
    "revisar": [
     "Preço não informado no PDF"
    ],
@@ -14339,7 +14598,7 @@
    "endereco": "Estrada Benedito Gomes de Souza, s/n",
    "observacoes": "QT TPL/MC CL APTO TPL",
    "credencial": false,
-   "pagina_pdf": 36,
+   "pagina_pdf": 37,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14385,7 +14644,7 @@
    "endereco": "Estrada Benedito Gomes de Souza - Pousada Montês",
    "observacoes": "MASSOTERAPEUTA",
    "credencial": false,
-   "pagina_pdf": 36,
+   "pagina_pdf": 37,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14431,7 +14690,7 @@
    "endereco": "Rua Major Pereira",
    "observacoes": "Servimos lanches 12h as 21h. QT- DBL/TPL",
    "credencial": false,
-   "pagina_pdf": 36,
+   "pagina_pdf": 37,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14475,7 +14734,7 @@
    "endereco": "Pousada",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 36,
+   "pagina_pdf": 37,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14514,7 +14773,7 @@
    "endereco": "Rod. Pref. Benedicto Gomes de Souza",
    "observacoes": "QTO- BELICHE / TV",
    "credencial": false,
-   "pagina_pdf": 36,
+   "pagina_pdf": 37,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14560,7 +14819,7 @@
    "endereco": "Estrada da Campista",
    "observacoes": "QT/ WC CL/ TV",
    "credencial": false,
-   "pagina_pdf": 36,
+   "pagina_pdf": 37,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14604,7 +14863,7 @@
    "endereco": "Rua São Sebastião, 100, Bairro Campista",
    "observacoes": "QTO- BELICHE / FLAT - BELICHE APTO - TPL BELICHE",
    "credencial": false,
-   "pagina_pdf": 36,
+   "pagina_pdf": 37,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14654,7 +14913,7 @@
    "endereco": "Rua Pedro Neto, estrada da Campista, Rua do Cruzeiro 14 km de Campista Bairro de Campos do Jordão/SP a Campos do Jordão/SP Pousada",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 37,
+   "pagina_pdf": 38,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14697,7 +14956,7 @@
    "endereco": "Rua Benedito Olimpio Miranda,",
    "observacoes": "APTO / TPL",
    "credencial": false,
-   "pagina_pdf": 37,
+   "pagina_pdf": 38,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14707,6 +14966,45 @@
     "wifi"
    ],
    "tipo_acomodacao": "Hospedaria rural"
+  },
+  {
+   "id": "hbedac6ac18",
+   "nome": "Paradinha do Pita",
+   "municipio": "Campos do Jordão",
+   "uf": "SP",
+   "tipo": "apoio",
+   "categoria": "Ponto de apoio",
+   "km_pdf": 82.0,
+   "ramal": "",
+   "km_inicio": 235.0,
+   "fora_trilha_km": null,
+   "preco_min": null,
+   "preco_max": null,
+   "preco_apartir": false,
+   "preco_texto": "",
+   "incluso": "",
+   "telefones": [
+    {
+     "numero": "(12) 99751-9088",
+     "whatsapp": true,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "angelagoncalvescristino@gmail.com",
+   "site": "",
+   "instagram": "",
+   "endereco": "Rua: Benedito Olimpio Miranda,2205-Vila Siomara",
+   "observacoes": "PONTO DE APOIO",
+   "credencial": false,
+   "pagina_pdf": 38,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "refeicoes",
+    "wifi"
+   ],
+   "tipo_acomodacao": ""
   },
   {
    "id": "h8e2441245f",
@@ -14748,7 +15046,7 @@
    "endereco": "Rua Nove 45, Vila Siomara",
    "observacoes": "Apoio para Bike QT TPL/Beliche/ TV",
    "credencial": false,
-   "pagina_pdf": 37,
+   "pagina_pdf": 38,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14796,7 +15094,7 @@
    "endereco": "Rua Benedito Olimpio de Miranda",
    "observacoes": "QT SLG/ DBL/TPL/TV/ FB APTO SLG/DBL/TPL/Beliche/ TV/FB",
    "credencial": false,
-   "pagina_pdf": 37,
+   "pagina_pdf": 38,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14851,7 +15149,7 @@
    "endereco": "Rua Passagem da Neblina, 60, Alto da Boa Vista",
    "observacoes": "QT - SLG/ DBL/TPL/ WC/TV/ VT pousadavillahegus Aberto 24h",
    "credencial": false,
-   "pagina_pdf": 37,
+   "pagina_pdf": 38,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -14902,7 +15200,7 @@
    "endereco": "Av. Alto da Boa Vista, 2065",
    "observacoes": "QT - TPL/ WC/TV/FB",
    "credencial": false,
-   "pagina_pdf": 37,
+   "pagina_pdf": 38,
    "revisar": [
     "Preço não informado no PDF"
    ],
@@ -14920,96 +15218,6 @@
     "wifi"
    ],
    "tipo_acomodacao": "Pousada"
-  },
-  {
-   "id": "h2588acd0b7",
-   "nome": "Vereda Café",
-   "municipio": "Campos do Jordão",
-   "uf": "SP",
-   "tipo": "apoio",
-   "categoria": "Ponto de apoio",
-   "km_pdf": 76.8,
-   "ramal": "",
-   "km_inicio": 240.2,
-   "fora_trilha_km": null,
-   "preco_min": null,
-   "preco_max": null,
-   "preco_apartir": false,
-   "preco_texto": "",
-   "incluso": "",
-   "telefones": [
-    {
-     "numero": "(12) 99732-5543",
-     "whatsapp": true,
-     "movel": true
-    }
-   ],
-   "contato": "",
-   "email": "maurohenriquef@gmail.com",
-   "site": "",
-   "instagram": "_cafevereda",
-   "endereco": "Avenida Eduardo Moreira da Cruz,1470 - Imbiry",
-   "observacoes": "PONTO DE APOIO",
-   "credencial": false,
-   "pagina_pdf": 37,
-   "revisar": [],
-   "origem": "pdf_ed19",
-   "comodidades": [
-    "cafe",
-    "cartao",
-    "wifi"
-   ],
-   "tipo_acomodacao": ""
-  },
-  {
-   "id": "h276184d47a",
-   "nome": "Refúgio dos Peregrinos",
-   "municipio": "Campos do Jordão",
-   "uf": "SP",
-   "tipo": "hospedagem",
-   "categoria": "Refúgio",
-   "km_pdf": 77.6,
-   "ramal": "",
-   "km_inicio": 239.4,
-   "fora_trilha_km": null,
-   "preco_min": 170.0,
-   "preco_max": null,
-   "preco_apartir": false,
-   "preco_texto": "Diária de : R$ 170,00",
-   "incluso": "Incluso café da manhã",
-   "telefones": [
-    {
-     "numero": "(12) 98143-0305",
-     "whatsapp": false,
-     "movel": true
-    },
-    {
-     "numero": "(12) 98152-5357",
-     "whatsapp": true,
-     "movel": true
-    }
-   ],
-   "contato": "2473 - Vale Encantado",
-   "email": "contato@refugiodosperegrinos.com.br",
-   "site": "www.refugiodosperegrinos.com.br",
-   "instagram": "",
-   "endereco": "Av. Eduardo Moreira da Cruz,",
-   "observacoes": "QT TPL/ WC CL",
-   "credencial": false,
-   "pagina_pdf": 38,
-   "revisar": [],
-   "origem": "pdf_ed19",
-   "comodidades": [
-    "banheiro_coletivo",
-    "cafe",
-    "estac_bike",
-    "lavanderia",
-    "quarto_triplo",
-    "refeicoes",
-    "souvenir",
-    "wifi"
-   ],
-   "tipo_acomodacao": "Casa do Peregrino"
   },
   {
    "id": "h6ce09e8031",
@@ -15067,6 +15275,96 @@
    "tipo_acomodacao": "Pousada"
   },
   {
+   "id": "h276184d47a",
+   "nome": "Refúgio dos Peregrinos",
+   "municipio": "Campos do Jordão",
+   "uf": "SP",
+   "tipo": "hospedagem",
+   "categoria": "Refúgio",
+   "km_pdf": 77.6,
+   "ramal": "",
+   "km_inicio": 239.4,
+   "fora_trilha_km": null,
+   "preco_min": 170.0,
+   "preco_max": null,
+   "preco_apartir": false,
+   "preco_texto": "Diária de : R$ 170,00",
+   "incluso": "Incluso café da manhã",
+   "telefones": [
+    {
+     "numero": "(12) 98143-0305",
+     "whatsapp": false,
+     "movel": true
+    },
+    {
+     "numero": "(12) 98152-5357",
+     "whatsapp": true,
+     "movel": true
+    }
+   ],
+   "contato": "2473 - Vale Encantado",
+   "email": "contato@refugiodosperegrinos.com.br",
+   "site": "www.refugiodosperegrinos.com.br",
+   "instagram": "",
+   "endereco": "Av. Eduardo Moreira da Cruz,",
+   "observacoes": "QT TPL/ WC CL",
+   "credencial": false,
+   "pagina_pdf": 39,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "banheiro_coletivo",
+    "cafe",
+    "estac_bike",
+    "lavanderia",
+    "quarto_triplo",
+    "refeicoes",
+    "souvenir",
+    "wifi"
+   ],
+   "tipo_acomodacao": "Casa do Peregrino"
+  },
+  {
+   "id": "h2588acd0b7",
+   "nome": "Vereda Café",
+   "municipio": "Campos do Jordão",
+   "uf": "SP",
+   "tipo": "apoio",
+   "categoria": "Ponto de apoio",
+   "km_pdf": 76.8,
+   "ramal": "",
+   "km_inicio": 240.2,
+   "fora_trilha_km": null,
+   "preco_min": null,
+   "preco_max": null,
+   "preco_apartir": false,
+   "preco_texto": "",
+   "incluso": "",
+   "telefones": [
+    {
+     "numero": "(12) 99732-5543",
+     "whatsapp": true,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "maurohenriquef@gmail.com",
+   "site": "",
+   "instagram": "_cafevereda",
+   "endereco": "Avenida Eduardo Moreira da Cruz,1470 - Imbiry",
+   "observacoes": "PONTO DE APOIO",
+   "credencial": false,
+   "pagina_pdf": 39,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "cafe",
+    "cartao",
+    "wifi"
+   ],
+   "tipo_acomodacao": ""
+  },
+  {
    "id": "h1ae8ee7fa0",
    "nome": "Lanchonete Carrossel",
    "municipio": "Campos do Jordão",
@@ -15096,7 +15394,7 @@
    "endereco": "Rua Maria Anacleto Germano.,66 - Imbiry",
    "observacoes": "PONTO DE APOIO WC",
    "credencial": false,
-   "pagina_pdf": 38,
+   "pagina_pdf": 39,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15104,6 +15402,50 @@
     "wifi"
    ],
    "tipo_acomodacao": ""
+  },
+  {
+   "id": "h5db87cd33c",
+   "nome": "Suítes Bela João e Maria",
+   "municipio": "Campos do Jordão",
+   "uf": "SP",
+   "tipo": "hospedagem",
+   "categoria": "Outro",
+   "km_pdf": 76.0,
+   "ramal": "",
+   "km_inicio": 241.0,
+   "fora_trilha_km": 0.05,
+   "preco_min": 190.0,
+   "preco_max": 200.0,
+   "preco_apartir": false,
+   "preco_texto": "Diária de: R$ 190,00 | a R$ 200,00",
+   "incluso": "Incluso café da manhã",
+   "telefones": [
+    {
+     "numero": "(35) 99789-3986",
+     "whatsapp": true,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "lemeselizabete@gmail.com",
+   "site": "",
+   "instagram": "belajoaoemaria",
+   "endereco": "Rua: João Miravetti Jordão,135-Vila Ondina",
+   "observacoes": "APTO/SGL/TV",
+   "credencial": false,
+   "pagina_pdf": 39,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "banheiro_privativo",
+    "cafe",
+    "cartao",
+    "estacionamento",
+    "quarto_individual",
+    "tv",
+    "wifi"
+   ],
+   "tipo_acomodacao": "Pousada"
   },
   {
    "id": "hcb16c7a42d",
@@ -15135,7 +15477,7 @@
    "endereco": "Rua Beta, 150, Jd. Andira",
    "observacoes": "APTO SLG/DBL/TPL/TV",
    "credencial": false,
-   "pagina_pdf": 38,
+   "pagina_pdf": 39,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15185,7 +15527,7 @@
    "endereco": "Av. Eduardo Moreira da Cruz,625 -Vila Ondina",
    "observacoes": "TV/FB QT / DBL",
    "credencial": false,
-   "pagina_pdf": 38,
+   "pagina_pdf": 39,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15231,7 +15573,7 @@
    "endereco": "Avenida Eduardo Moreira da Cruz,",
    "observacoes": "APTO - DBL/ TPL/ TV",
    "credencial": false,
-   "pagina_pdf": 38,
+   "pagina_pdf": 39,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15283,7 +15625,7 @@
    "endereco": "Rua Dr Ivan Pinheiro Prado, 325, Imbiri",
    "observacoes": "QT -SGL/ DBL / TPL - WC CL",
    "credencial": false,
-   "pagina_pdf": 38,
+   "pagina_pdf": 39,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15333,7 +15675,7 @@
    "endereco": "Rua Delta, 50, Vila Ondina, KM 75,5",
    "observacoes": "APTO/ SGL/DBL/ TPL/ TV/ FB",
    "credencial": false,
-   "pagina_pdf": 38,
+   "pagina_pdf": 39,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15374,7 +15716,7 @@
    "endereco": "75,3 2,4m fora da trilha",
    "observacoes": "Villa Belle Chalés Diária de: R$ 170,00 a R$ 890,00 Incluso café da manhã villabellechales R. Dr. Dorival",
    "credencial": false,
-   "pagina_pdf": 39,
+   "pagina_pdf": 40,
    "revisar": [
     "Quilometragem não informada no PDF (fora da trilha / consultar)",
     "Preço não informado no PDF",
@@ -15410,7 +15752,7 @@
    "endereco": "",
    "observacoes": "Acacias da Villa Café e Lanchonete ea-moreira@hotmail.com Rua Neme Saloum Najar,",
    "credencial": false,
-   "pagina_pdf": 39,
+   "pagina_pdf": 40,
    "revisar": [
     "Quilometragem não informada no PDF (fora da trilha / consultar)",
     "Telefone não informado"
@@ -15443,7 +15785,7 @@
    "endereco": "da trilha INFORMAÇÕES QUE INSERIMOS NO INFORMAÇÃO SOBRE KM DOS PONTOS DE FÉ POSSUI ATÉ ESTE MOMENTO 3 OPÇÕES DE POR PINDAMONHANGABA SENTIDO BAIRRO POR PINDAMONHANGABA SENTIDO BAIRRO POR GUARATINGUETÁ SENTIDO BAIRRO DO HÁ VARIAÇÃO DE QUILOMETRAGEM, PARA O ITEM RAMAIS, NESTE LINK: ABAIXO ATENTAR-SE QUE A KM É REFERENTE A QUE ESTIVEREM NAS OPÇÕES FINAIS II E III PINDAMONHANGABA/SP Campos do Jordão a Piracuama Bairro de No município de Pindamonhangaba o dois trajetos que possuem a mesma KM: pelo Bairro do Mandu + Ribeirão Grande OU via Centro Pousada",
    "observacoes": "Vila Paty patyamaral06@gmail.com Rua Sebastiao Pedro dos PARTIR RAMAIS",
    "credencial": false,
-   "pagina_pdf": 39,
+   "pagina_pdf": 40,
    "revisar": [
     "Quilometragem não informada no PDF (fora da trilha / consultar)",
     "Telefone não informado"
@@ -15492,7 +15834,7 @@
    "endereco": "Rua Duque de Caxias, 565, Abernesia Casa Mãe Nossa Senhora da Alegria Comunidade Católica Bodas de Cana José Mauro Rua Julio Carlos Ribeiro, 172, Fracalanza",
    "observacoes": "QT - DBL /WC CL /TV APTO - DBL/ TPL",
    "credencial": false,
-   "pagina_pdf": 39,
+   "pagina_pdf": 40,
    "revisar": [
     "Mais de dois valores de diária — conferir"
    ],
@@ -15545,7 +15887,7 @@
    "endereco": "Rua Senador João Sampaio",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 39,
+   "pagina_pdf": 40,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15590,7 +15932,7 @@
    "endereco": "Rua Isai Leirner, 87, Vila Everest",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 39,
+   "pagina_pdf": 40,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15630,7 +15972,7 @@
    "endereco": "Av Dr. Adhemar de Barros, 1.100, Alto da Boa Vista",
    "observacoes": "QT -DBL / TPL/WC/TV marcelus@kairoz.com.br",
    "credencial": false,
-   "pagina_pdf": 40,
+   "pagina_pdf": 41,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15676,7 +16018,7 @@
    "endereco": "Patricia",
    "observacoes": "QT DBL / WC CL/TV / APTO DBL/ TPL/ Beliche/ TV",
    "credencial": false,
-   "pagina_pdf": 40,
+   "pagina_pdf": 41,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15721,7 +16063,7 @@
    "endereco": "Rua Mario Crisol Donha, 270, Jardim Jaguaribe",
    "observacoes": "APTO- SLG/ DBL/ TPL",
    "credencial": false,
-   "pagina_pdf": 40,
+   "pagina_pdf": 41,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15774,7 +16116,7 @@
    "endereco": "Av. Frei Orestes Girardi,",
    "observacoes": "PONTO DE APOIO Atendimento das 2125 11:00hs as 15:30h",
    "credencial": false,
-   "pagina_pdf": 40,
+   "pagina_pdf": 41,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15813,7 +16155,7 @@
    "endereco": "Av. Dr. Adhemar de Barros, 330, Bairro Abernessia",
    "observacoes": "SLG/DBL/TPL/Beliche",
    "credencial": false,
-   "pagina_pdf": 40,
+   "pagina_pdf": 41,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15867,7 +16209,7 @@
    "endereco": "Rua Taubaté, 171, Vila Fracalanza",
    "observacoes": "Check in 14h Chek out 12h APTO DBL/ TPL/ Beliche/ TV",
    "credencial": false,
-   "pagina_pdf": 40,
+   "pagina_pdf": 41,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15920,7 +16262,7 @@
    "endereco": "Av. Emílo Lang Junior, 350,Bairro do Capivari",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 40,
+   "pagina_pdf": 41,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -15968,7 +16310,7 @@
    "endereco": "Av Emílio Lang Junior, Bairro do Recanto Feliz",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 40,
+   "pagina_pdf": 41,
    "revisar": [
     "km herdado do registro anterior — confirmar"
    ],
@@ -16016,7 +16358,7 @@
    "endereco": "Av Emílio Lang Junior, 980, Bairro Recanto Feliz",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 40,
+   "pagina_pdf": 41,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16059,7 +16401,7 @@
    "endereco": "Travessa dos Embaubas, 121, Jasmim da Serra",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 40,
+   "pagina_pdf": 41,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16102,7 +16444,7 @@
    "endereco": "Rua Seis, CEP 12478-044",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 40,
+   "pagina_pdf": 41,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16152,7 +16494,7 @@
    "endereco": "Av Pedro Paulo,5400 - Vale Feliz",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 40,
+   "pagina_pdf": 41,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16201,7 +16543,7 @@
    "endereco": "Rua Inácio Caetano, 450, Vila Abernessia",
    "observacoes": "bikeville_ APTO/ SGL/DBL/ TPL Reservas",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16248,7 +16590,7 @@
    "endereco": "Rua Helvecia, 285, Vila Nova Suiça",
    "observacoes": "Reserva p/ grupos APTO SLG/DBL/TPL/TV",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16295,7 +16637,7 @@
    "endereco": "R. Projetada ,115- Recanto Fojo",
    "observacoes": "QT / SGL /DBL",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16340,7 +16682,7 @@
    "endereco": "Estrada João Jorge Saad, 22010",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16385,7 +16727,7 @@
    "endereco": "Estrada Municipal n°88 (Artur Bastos Magalhães)",
    "observacoes": "APTO/ SGL/DBL/ TPL TV/FB/ VS",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16440,7 +16782,7 @@
    "endereco": "Avenida Pedro Paulo, 7055",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16471,7 +16813,12 @@
    "incluso": "",
    "telefones": [
     {
-     "numero": "(12) 99724-9474",
+     "numero": "(12) 99252-6145",
+     "whatsapp": false,
+     "movel": true
+    },
+    {
+     "numero": "(12) 99650-2195",
      "whatsapp": false,
      "movel": true
     }
@@ -16483,7 +16830,7 @@
    "endereco": "Avenida Pedro Paulo,7545-Jd embaixador Pousada",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16524,7 +16871,7 @@
    "endereco": "APTO/ SGL/ NÃO ACEITAMOS CAMPING",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16566,7 +16913,7 @@
    "endereco": "Rua Lima Barreto, 239, Vila Bela",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [],
@@ -16602,7 +16949,7 @@
    "endereco": "Estrada Cênica Guaratinguetá",
    "observacoes": "QT TPL/WC CL",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16651,7 +16998,7 @@
    "endereco": "",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16697,7 +17044,7 @@
    "endereco": "",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16737,7 +17084,7 @@
    "endereco": "Estrada Cênica, 2075 - Gomeral",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16775,14 +17122,14 @@
      "movel": true
     }
    ],
-   "contato": "",
+   "contato": "DBL/ TV/VS/FB",
    "email": "",
    "site": "",
    "instagram": "",
    "endereco": "Estrad. Campos a Guara,",
    "observacoes": "9294",
    "credencial": false,
-   "pagina_pdf": 41,
+   "pagina_pdf": 42,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16827,7 +17174,7 @@
    "endereco": "Estrada Municipal João Jorge Saad,",
    "observacoes": "APTO/ SGL/DBL/ TPL mauriciovitalli74@gmail.com",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16875,7 +17222,7 @@
    "endereco": "Avenida Pedro Paulo, 7545, Loja D Pousada",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -16911,7 +17258,7 @@
    "endereco": "Rod. Dr Caio Gomes Figueiredo, Pousada",
    "observacoes": "Jair 11900",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [
     "Telefone não informado"
    ],
@@ -16956,7 +17303,7 @@
    "endereco": "Rua 10 de Julho, 48, Centro",
    "observacoes": "SLG / DBL / TPL",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17001,7 +17348,7 @@
    "endereco": "Rua São João Bosco, 727, Santana",
    "observacoes": "PONTO DE APOIO",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17041,7 +17388,7 @@
    "endereco": "Amanda",
    "observacoes": "QT SLG/DBL/TPL TV/ AC",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [
     "Preço não informado no PDF"
    ],
@@ -17092,7 +17439,7 @@
    "endereco": "Rua Prudente de Moraes, 173, Centro",
    "observacoes": "QT-TPL/ Beliche/ WC CL / VT APTO-TPL/Beliche",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17137,7 +17484,7 @@
    "endereco": "Estrada Cênica, 1002",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17178,7 +17525,7 @@
    "endereco": "Estrada Municipal, 9000",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17220,7 +17567,7 @@
    "endereco": "",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [
     "Endereço não identificado"
    ],
@@ -17262,7 +17609,7 @@
    "endereco": "Estrada Cênica, 1299 - Gomeral",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17302,7 +17649,7 @@
    "endereco": "Estrada Municipal, 3500",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17346,7 +17693,7 @@
    "endereco": "@cafenocaminho",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17376,11 +17723,6 @@
    "telefones": [
     {
      "numero": "(12) 99616-5397",
-     "whatsapp": false,
-     "movel": true
-    },
-    {
-     "numero": "(12) 99726-5416",
      "whatsapp": true,
      "movel": true
     }
@@ -17392,7 +17734,7 @@
    "endereco": "Estrada cênica guaratinguetá,775- Gomeral",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17435,7 +17777,7 @@
    "endereco": "",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 42,
+   "pagina_pdf": 43,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17475,7 +17817,7 @@
    "endereco": "Av. Mons João José de Azevedo,985 - Crispim",
    "observacoes": "PONTO DE APOIO WC",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17520,7 +17862,7 @@
    "endereco": "Pousada",
    "observacoes": "QTO - TPL/WC/TV/VT/VS/AC",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17566,7 +17908,7 @@
    "endereco": "Estrada Municipal Luiza Fernandes de Miranda Pousada",
    "observacoes": "Beliche",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17617,7 +17959,7 @@
    "endereco": "Av Abel Fabricio Dias, 2900, Pq das Palmeiras",
    "observacoes": "SLG / DBL / TPL / BELICHE TV / AC / FB",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17672,7 +18014,7 @@
    "endereco": "Consultar valores!",
    "observacoes": "APTO/ SGL DBL/ TPL TV/FB/AC",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [
     "Preço não informado no PDF"
    ],
@@ -17726,7 +18068,7 @@
    "endereco": "Est. Municipal Luiza Fernandes de Miranda,",
    "observacoes": "DBL /TV / WC CL / QT TPL 17500",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17773,7 +18115,7 @@
    "endereco": "",
    "observacoes": "APTO/ SGL/DBL/TPL TV/FB/",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [
     "Endereço não identificado"
    ],
@@ -17827,7 +18169,7 @@
    "endereco": "",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [
     "Endereço não identificado"
    ],
@@ -17876,7 +18218,7 @@
    "endereco": "",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [
     "Endereço não identificado"
    ],
@@ -17924,7 +18266,7 @@
    "endereco": "Estrada cênica José Jorge boueri",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -17965,7 +18307,7 @@
    "endereco": "Est. Trancredo de Almeida Neves",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18011,7 +18353,7 @@
    "endereco": "Paula BELICHE/ WC CL Recanto Tou a Toa @recantotouatoa",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18053,7 +18395,7 @@
    "endereco": "Estrada Municipal, 350, Gomeral",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18102,7 +18444,7 @@
    "endereco": "APTO/ SGL/DBL",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 43,
+   "pagina_pdf": 44,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18145,7 +18487,7 @@
    "endereco": "Marcus / Fernando Porto Itaguaçu, s/n",
    "observacoes": "PONTO DE APOIO WC CL",
    "credencial": false,
-   "pagina_pdf": 44,
+   "pagina_pdf": 45,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18189,7 +18531,7 @@
    "endereco": "Rua Itaguaçu, 2500",
    "observacoes": "QT/ SGL/ DBL/ TPL TV/ VS WCCL",
    "credencial": false,
-   "pagina_pdf": 44,
+   "pagina_pdf": 45,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18236,7 +18578,7 @@
    "endereco": "Avenida Itaguassu, 2020",
    "observacoes": "Flat - TPL/ WC CL/ TV",
    "credencial": false,
-   "pagina_pdf": 44,
+   "pagina_pdf": 45,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18281,7 +18623,7 @@
    "endereco": "Av Itaguassu, 1600, São Sebastião",
    "observacoes": "QT- SGL/ DBL/ TPL/TV/ VT/AC",
    "credencial": false,
-   "pagina_pdf": 44,
+   "pagina_pdf": 45,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18329,7 +18671,7 @@
    "endereco": "Av. Itaguaçu, 1548, Bairro São Sebastião",
    "observacoes": "QT SLG/DBL/TPL WC/VS/AC/FB",
    "credencial": false,
-   "pagina_pdf": 44,
+   "pagina_pdf": 45,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18379,7 +18721,7 @@
    "endereco": "Estrada Vicinal Tancredo Neves 62000, Bairro Monte Verde",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 44,
+   "pagina_pdf": 45,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18426,7 +18768,7 @@
    "endereco": "Estrada Vicional Tancredo de Almeida Neves , s/n, Pedrinhas",
    "observacoes": "WC/ VT",
    "credencial": false,
-   "pagina_pdf": 44,
+   "pagina_pdf": 45,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18475,7 +18817,7 @@
    "endereco": "Estrada Presidente Tancredo Neves Bairro Pedrinha",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 44,
+   "pagina_pdf": 45,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18526,7 +18868,7 @@
    "endereco": "Nelson QT - WC Suites (Cama de solteiro)",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 44,
+   "pagina_pdf": 45,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18577,7 +18919,7 @@
    "endereco": "Cleber QT SLG/DBL/TPL/TV VS/AC",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 44,
+   "pagina_pdf": 45,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18625,7 +18967,7 @@
    "endereco": "Estrada Taquaral 420 Pedrinha",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 44,
+   "pagina_pdf": 45,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18673,7 +19015,7 @@
    "endereco": "Rodovia Presidente Tancredo, Neves",
    "observacoes": "500",
    "credencial": false,
-   "pagina_pdf": 45,
+   "pagina_pdf": 46,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18714,7 +19056,7 @@
    "endereco": "Estr. Vicinal Tancredo de A. Neves, 510, Pedrinhas",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 45,
+   "pagina_pdf": 46,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18755,7 +19097,7 @@
    "endereco": "Área para descanso PONTO DE APOIO",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 45,
+   "pagina_pdf": 46,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18795,7 +19137,7 @@
    "endereco": "Pousada Observações",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 45,
+   "pagina_pdf": 46,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18836,7 +19178,7 @@
    "endereco": "Welder",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 45,
+   "pagina_pdf": 46,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18884,7 +19226,7 @@
    "endereco": "Av. Miguel Vieira dos Santos,",
    "observacoes": "8578",
    "credencial": false,
-   "pagina_pdf": 45,
+   "pagina_pdf": 46,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18923,7 +19265,7 @@
    "endereco": "Av. Miguel Vieira dos Santos,",
    "observacoes": "8578",
    "credencial": false,
-   "pagina_pdf": 45,
+   "pagina_pdf": 46,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -18962,7 +19304,7 @@
    "endereco": "Área para descanso",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 45,
+   "pagina_pdf": 46,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -19008,7 +19350,7 @@
    "endereco": "Av. Miguel Vieira dos Santos, 100, Vista Alegre",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 45,
+   "pagina_pdf": 46,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -19041,7 +19383,7 @@
    "endereco": "1,4 km do Santuário",
    "observacoes": "Rainha do Brasil Diária a partir de: R$ 434,00 www.rainhahoteis.com.br Rua Isaac Ferreira de",
    "credencial": false,
-   "pagina_pdf": 46,
+   "pagina_pdf": 47,
    "revisar": [
     "Quilometragem não informada no PDF (fora da trilha / consultar)",
     "Telefone não informado"
@@ -19085,7 +19427,7 @@
    "endereco": "R. Antonio de Oliveira Portes ,223-Centro",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 46,
+   "pagina_pdf": 47,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -19136,7 +19478,7 @@
    "endereco": "Praça Francisco de Assis Galvão, 88, Raspadão",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 46,
+   "pagina_pdf": 47,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -19183,7 +19525,7 @@
    "endereco": "Rua José Teodoro Correia, 50, Chácara Tropical",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 46,
+   "pagina_pdf": 47,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -19223,7 +19565,7 @@
    "endereco": "Praça Miguel Correia dos Ouros, 135, Centro",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 46,
+   "pagina_pdf": 47,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -19270,7 +19612,7 @@
    "endereco": "Praça Miguel Correia dos Ouros, 82, Centro Observações APTO- SGL/DBL/ TV/AC/FB",
    "observacoes": "",
    "credencial": false,
-   "pagina_pdf": 46,
+   "pagina_pdf": 47,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -19311,7 +19653,7 @@
    "endereco": "Rua Isaac Ferreira de Encarnação,501, Jd Paraíba",
    "observacoes": "APTO- SGL/DBL/ TV/AC/FB",
    "credencial": false,
-   "pagina_pdf": 47,
+   "pagina_pdf": 48,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -19359,7 +19701,7 @@
    "endereco": "Rua Barão do Rio Branco, 201, Centro",
    "observacoes": "QT DBL - TPL / WC CL",
    "credencial": false,
-   "pagina_pdf": 47,
+   "pagina_pdf": 48,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -19410,7 +19752,7 @@
    "endereco": "Rua Santa Rita, 352, Santa Rita",
    "observacoes": "APTO SLG/DBL/TPL/TV AC/FB",
    "credencial": false,
-   "pagina_pdf": 47,
+   "pagina_pdf": 48,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -19465,7 +19807,7 @@
    "endereco": "",
    "observacoes": "APOIO AOS PEREGRINOS Disponibilidade de translado",
    "credencial": false,
-   "pagina_pdf": 47,
+   "pagina_pdf": 48,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [],
@@ -19511,7 +19853,7 @@
    "endereco": "Av. Getúlio Vargas, 465, Bairro Santa Rita",
    "observacoes": "APTO/ SGL/DBL/ TPL TV/VT/FB/AC",
    "credencial": false,
-   "pagina_pdf": 47,
+   "pagina_pdf": 48,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -19565,7 +19907,7 @@
    "endereco": "Av. Getúlio Vargas, 511, Bairro Santa Rita",
    "observacoes": "APTO/ SGL/DBL/ TPL AC/ VT/FB",
    "credencial": false,
-   "pagina_pdf": 47,
+   "pagina_pdf": 48,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -19618,7 +19960,7 @@
    "endereco": "Travessa José Augusto de Castro, 101, Santa Rita",
    "observacoes": "LANCE DE ESCADAS Estacionamento Conveniado APTO- SGL/DBL/ TPL/TV/VT/AC/FB",
    "credencial": false,
-   "pagina_pdf": 47,
+   "pagina_pdf": 48,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -19674,7 +20016,7 @@
    "endereco": "Av. Getúlio Vargas, 433, Vila Santa Rita",
    "observacoes": "F B APTO/ SGL/DBL/ TPL/TV/VT",
    "credencial": false,
-   "pagina_pdf": 47,
+   "pagina_pdf": 48,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
