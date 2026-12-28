@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edicao": "19.2",
-  "atualizado": "30/11/2026",
+  "edicao": "19.3",
+  "atualizado": "31/12/2026",
   "arquivo": "ramal-principal.pdf"
  },
  "hosp": [
@@ -3526,6 +3526,7 @@
    "comodidades": [
     "banheiro_coletivo",
     "cafe",
+    "estacionamento",
     "lavanderia",
     "quarto_triplo",
     "refeicoes",
@@ -3986,6 +3987,45 @@
     "estac_bike",
     "estacionamento",
     "refeicoes",
+    "wifi"
+   ],
+   "tipo_acomodacao": ""
+  },
+  {
+   "id": "h9e4505a407",
+   "nome": "Uai Lava Express",
+   "municipio": "Ouro Fino",
+   "uf": "MG",
+   "tipo": "apoio",
+   "categoria": "Ponto de apoio",
+   "km_pdf": 244.6,
+   "ramal": "",
+   "km_inicio": 72.4,
+   "fora_trilha_km": null,
+   "preco_min": null,
+   "preco_max": null,
+   "preco_apartir": false,
+   "preco_texto": "",
+   "incluso": "",
+   "telefones": [
+    {
+     "numero": "(35) 99869-7620",
+     "whatsapp": true,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "uailavaourofinomg@gmail.com",
+   "site": "",
+   "instagram": "uailavaourofinomg",
+   "endereco": "Rua: 13 de maio ,1002-Centro",
+   "observacoes": "PONTO DE APOIO WC",
+   "credencial": false,
+   "pagina_pdf": 12,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "lavanderia",
     "wifi"
    ],
    "tipo_acomodacao": ""
@@ -8490,6 +8530,52 @@
    "tipo_acomodacao": "Casa do Peregrino"
   },
   {
+   "id": "h0b21ced5ee",
+   "nome": "Pousada Mãe Cota",
+   "municipio": "Tocos do Moji",
+   "uf": "MG",
+   "tipo": "hospedagem",
+   "categoria": "Pousada",
+   "km_pdf": 197.9,
+   "ramal": "",
+   "km_inicio": 119.1,
+   "fora_trilha_km": 0.11,
+   "preco_min": 90.0,
+   "preco_max": 120.0,
+   "preco_apartir": false,
+   "preco_texto": "Diária de : R$ 90,00 | a R$ 120,00",
+   "incluso": "",
+   "telefones": [
+    {
+     "numero": "(35) 99948-8311",
+     "whatsapp": true,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "jackbpereira@hotmail.com",
+   "site": "",
+   "instagram": "pousadamaecota",
+   "endereco": "Rua: Pedro Fabricio da Rosa,10 - Centro",
+   "observacoes": "QT/DBL/TPL/TV",
+   "credencial": false,
+   "pagina_pdf": 22,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "cafe",
+    "estac_bike",
+    "estacionamento",
+    "lavanderia",
+    "pix",
+    "quarto_duplo",
+    "quarto_triplo",
+    "tv",
+    "wifi"
+   ],
+   "tipo_acomodacao": "Pousada"
+  },
+  {
    "id": "h3781ac97a9",
    "nome": "Sabor da Casa Restaurante e Pizzaria",
    "municipio": "Tocos do Moji",
@@ -8512,11 +8598,11 @@
      "movel": true
     }
    ],
-   "contato": "Telefone",
+   "contato": "",
    "email": "restauranteepizzariasabordacas@gmail.com",
    "site": "",
    "instagram": "sabordacasatocos",
-   "endereco": "Av. Joaquim Bento da Silva,75 - Centro Pousada",
+   "endereco": "Av. Joaquim Bento da Silva,75 - Centro",
    "observacoes": "PONTO DE APOIO WC",
    "credencial": false,
    "pagina_pdf": 22,
@@ -8591,14 +8677,14 @@
      "movel": true
     }
    ],
-   "contato": "Aline Silva",
+   "contato": "Aline Silva / Telefone",
    "email": "",
    "site": "",
    "instagram": "massoterapeuta.alinesilva",
-   "endereco": "Rua Geralda Maria da Silva, 33, Centro",
+   "endereco": "Rua Geralda Maria da Silva, 33, Centro a natureza e aprecie a produção de morango. 22km de Tocos do Moji/MG para Estiva/MG Pousada",
    "observacoes": "MASSOTERAPEUTA WC CL Massagens",
    "credencial": false,
-   "pagina_pdf": 22,
+   "pagina_pdf": 23,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
@@ -8643,9 +8729,9 @@
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
+    "apoio_bike",
     "banheiro_coletivo",
     "cafe",
-    "estac_bike",
     "estacionamento",
     "lavanderia",
     "quarto_triplo",
@@ -8685,10 +8771,10 @@
    ],
    "origem": "pdf_ed19",
    "comodidades": [
+    "apoio_bike",
     "banheiro_coletivo",
     "beliche",
     "cafe",
-    "estac_bike",
     "estacionamento",
     "lavanderia",
     "pix",
@@ -12256,7 +12342,7 @@
    "preco_max": 180.0,
    "preco_apartir": false,
    "preco_texto": "Diária de R$ 140,00 | a R$ 180,00",
-   "incluso": "",
+   "incluso": "Incluso café da manhã",
    "telefones": [
     {
      "numero": "(35) 99880-0357",
@@ -12267,15 +12353,18 @@
    "contato": "",
    "email": "flaviavale_fono@hotmail.com",
    "site": "",
-   "instagram": "",
+   "instagram": "hospedaria_dovale",
    "endereco": "Juscelino kubitschek , 296 - Centro",
-   "observacoes": "QT / DBL/ TPL/VS",
+   "observacoes": "WC CL QT / DBL/ TPL/VS",
    "credencial": true,
    "pagina_pdf": 31,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
+    "banheiro_coletivo",
+    "cafe",
     "credencial",
+    "escalda_pes",
     "estac_bike",
     "pix",
     "quarto_duplo",
@@ -12958,52 +13047,6 @@
    "tipo_acomodacao": ""
   },
   {
-   "id": "h44d3a1fcdb",
-   "nome": "Pousada Maria Raquel",
-   "municipio": "Canta Galo (São Bento do Sapucaí)",
-   "uf": "SP",
-   "tipo": "hospedagem",
-   "categoria": "Pousada",
-   "km_pdf": 117.0,
-   "ramal": "",
-   "km_inicio": 200.0,
-   "fora_trilha_km": null,
-   "preco_min": 160.0,
-   "preco_max": 180.0,
-   "preco_apartir": false,
-   "preco_texto": "Diária de : R$ 160,00 | a R$ 180,00",
-   "incluso": "",
-   "telefones": [
-    {
-     "numero": "(12) 99642-7334",
-     "whatsapp": true,
-     "movel": true
-    }
-   ],
-   "contato": "",
-   "email": "pousadamariaraquel30@gmail.com",
-   "site": "",
-   "instagram": "",
-   "endereco": "Estrada Mun. José Rodrigues da Silva ,1306- Cantagalo",
-   "observacoes": "QT/TPL",
-   "credencial": false,
-   "pagina_pdf": 33,
-   "revisar": [],
-   "origem": "pdf_ed19",
-   "comodidades": [
-    "cafe",
-    "escalda_pes",
-    "estac_bike",
-    "estacionamento",
-    "lavanderia",
-    "pix",
-    "quarto_triplo",
-    "refeicoes",
-    "wifi"
-   ],
-   "tipo_acomodacao": "Pousada"
-  },
-  {
    "id": "h439f7b119d",
    "nome": "Pousada do Galo",
    "municipio": "Canta Galo (São Bento do Sapucaí)",
@@ -13168,15 +13211,17 @@
      "movel": true
     }
    ],
-   "contato": "Aline / 07 km do Bairro do / Telefone",
+   "contato": "Aline",
    "email": "recantogalodeouro.cantagalo@gmail.com",
    "site": "",
    "instagram": "",
-   "endereco": "São Bento do Sapucaí a Luminosa Bairro de Brazópolis Pousada",
-   "observacoes": "QT DBL/Beliche/WC CL/ TV Flat TPL Galo",
+   "endereco": "",
+   "observacoes": "QT DBL/Beliche/WC CL/ TV Flat TPL",
    "credencial": false,
-   "pagina_pdf": 34,
-   "revisar": [],
+   "pagina_pdf": 33,
+   "revisar": [
+    "Endereço não identificado"
+   ],
    "origem": "pdf_ed19",
    "comodidades": [
     "banheiro_coletivo",
@@ -13195,6 +13240,52 @@
     "wifi"
    ],
    "tipo_acomodacao": "Hospedaria rural"
+  },
+  {
+   "id": "h44d3a1fcdb",
+   "nome": "Pousada Maria Raquel",
+   "municipio": "Canta Galo (São Bento do Sapucaí)",
+   "uf": "SP",
+   "tipo": "hospedagem",
+   "categoria": "Pousada",
+   "km_pdf": 117.0,
+   "ramal": "",
+   "km_inicio": 200.0,
+   "fora_trilha_km": null,
+   "preco_min": 160.0,
+   "preco_max": 180.0,
+   "preco_apartir": false,
+   "preco_texto": "Diária de : R$ 160,00 | a R$ 180,00",
+   "incluso": "",
+   "telefones": [
+    {
+     "numero": "(12) 99642-7334",
+     "whatsapp": true,
+     "movel": true
+    }
+   ],
+   "contato": "07 km do Bairro do / Telefone",
+   "email": "pousadamariaraquel30@gmail.com",
+   "site": "",
+   "instagram": "",
+   "endereco": "Estrada Mun. José Rodrigues da Silva ,1306- Cantagalo São Bento do Sapucaí a Luminosa Bairro de Brazópolis Pousada",
+   "observacoes": "QT/TPL Galo",
+   "credencial": false,
+   "pagina_pdf": 34,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "cafe",
+    "escalda_pes",
+    "estac_bike",
+    "estacionamento",
+    "lavanderia",
+    "pix",
+    "quarto_triplo",
+    "refeicoes",
+    "wifi"
+   ],
+   "tipo_acomodacao": "Pousada"
   },
   {
    "id": "h7ebafd7ec3",
@@ -13825,14 +13916,17 @@
    "site": "",
    "instagram": "",
    "endereco": "Praça José Bento, 129 - Luminosa",
-   "observacoes": "QT /SGL /DBL / TPL / TV",
+   "observacoes": "Aceita pets QT /SGL /DBL / TPL / TV",
    "credencial": false,
    "pagina_pdf": 35,
    "revisar": [],
    "origem": "pdf_ed19",
    "comodidades": [
     "cafe",
+    "camping",
     "cartao",
+    "estac_bike",
+    "estacionamento",
     "lavanderia",
     "piscina",
     "quarto_duplo",
@@ -14182,15 +14276,63 @@
    "tipo_acomodacao": "Hospedaria rural"
   },
   {
-   "id": "h4315953c90",
+   "id": "h17e60155b6",
+   "nome": "Pousada Sagrada Família",
+   "municipio": "Luminosa (Brazópolis)",
+   "uf": "MG",
+   "tipo": "hospedagem",
+   "categoria": "Pousada",
+   "km_pdf": 107.4,
+   "ramal": "",
+   "km_inicio": 209.6,
+   "fora_trilha_km": null,
+   "preco_min": 150.0,
+   "preco_max": 180.0,
+   "preco_apartir": false,
+   "preco_texto": "Diária de : R$ 150,00 | a R$ 180,00",
+   "incluso": "Incluso Jantar e Café da manhã",
+   "telefones": [
+    {
+     "numero": "(35) 99749-2227",
+     "whatsapp": true,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "pousadasagradafamilia70@gmail.com",
+   "site": "",
+   "instagram": "pousada.sagrada_familia",
+   "endereco": "Bairro Valentins , SN - Luminosa",
+   "observacoes": "VS QT / DBL/TPL",
+   "credencial": false,
+   "pagina_pdf": 36,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "cafe",
+    "escalda_pes",
+    "estac_bike",
+    "estacionamento",
+    "lavanderia",
+    "pix",
+    "quarto_duplo",
+    "quarto_triplo",
+    "refeicoes",
+    "ventilador",
+    "wifi"
+   ],
+   "tipo_acomodacao": "Pousada"
+  },
+  {
+   "id": "hbf8469ea3c",
    "nome": "Pousada Dona Inês",
    "municipio": "Luminosa (Brazópolis)",
    "uf": "MG",
    "tipo": "hospedagem",
    "categoria": "Pousada",
-   "km_pdf": 108.0,
+   "km_pdf": 107.0,
    "ramal": "",
-   "km_inicio": 209.0,
+   "km_inicio": 210.0,
    "fora_trilha_km": null,
    "preco_min": 140.0,
    "preco_max": 200.0,
@@ -14236,63 +14378,15 @@
    "tipo_acomodacao": "Casa de família"
   },
   {
-   "id": "h392fd9da9d",
-   "nome": "Pousada Sagrada Família",
-   "municipio": "Luminosa (Brazópolis)",
-   "uf": "MG",
-   "tipo": "hospedagem",
-   "categoria": "Pousada",
-   "km_pdf": 107.0,
-   "ramal": "",
-   "km_inicio": 210.0,
-   "fora_trilha_km": null,
-   "preco_min": 150.0,
-   "preco_max": 180.0,
-   "preco_apartir": false,
-   "preco_texto": "Diária de : R$ 150,00 | a R$ 180,00",
-   "incluso": "Incluso Jantar e Café da manhã",
-   "telefones": [
-    {
-     "numero": "(35) 99749-2227",
-     "whatsapp": true,
-     "movel": true
-    }
-   ],
-   "contato": "",
-   "email": "pousadasagradafamilia70@gmail.com",
-   "site": "",
-   "instagram": "pousada.sagrada_familia",
-   "endereco": "Bairro Valentins , SN - Luminosa",
-   "observacoes": "VS QT / DBL/TPL",
-   "credencial": false,
-   "pagina_pdf": 36,
-   "revisar": [],
-   "origem": "pdf_ed19",
-   "comodidades": [
-    "cafe",
-    "escalda_pes",
-    "estac_bike",
-    "estacionamento",
-    "lavanderia",
-    "pix",
-    "quarto_duplo",
-    "quarto_triplo",
-    "refeicoes",
-    "ventilador",
-    "wifi"
-   ],
-   "tipo_acomodacao": "Pousada"
-  },
-  {
-   "id": "ha52af25844",
+   "id": "ha4a552d5b5",
    "nome": "Pousada Viver a Serra",
    "municipio": "Luminosa (Brazópolis)",
    "uf": "MG",
    "tipo": "hospedagem",
    "categoria": "Pousada",
-   "km_pdf": 107.0,
+   "km_pdf": 106.0,
    "ramal": "",
-   "km_inicio": 210.0,
+   "km_inicio": 211.0,
    "fora_trilha_km": null,
    "preco_min": 200.0,
    "preco_max": 250.0,
@@ -14325,7 +14419,6 @@
     "cafe",
     "cartao",
     "escalda_pes",
-    "estac_bike",
     "estacionamento",
     "lavanderia",
     "quarto_duplo",
@@ -16096,7 +16189,7 @@
    "preco_max": null,
    "preco_apartir": false,
    "preco_texto": "",
-   "incluso": "Almoço a partir de R$ 26,90",
+   "incluso": "Almoço a partir de R$64,90",
    "telefones": [
     {
      "numero": "(12) 3664-2622",
@@ -16104,7 +16197,7 @@
      "movel": false
     },
     {
-     "numero": "(12) 99704-0112",
+     "numero": "(12) 99707-8262",
      "whatsapp": true,
      "movel": true
     }
@@ -16114,7 +16207,7 @@
    "site": "",
    "instagram": "",
    "endereco": "Av. Frei Orestes Girardi,",
-   "observacoes": "PONTO DE APOIO Atendimento das 2125 11:00hs as 15:30h",
+   "observacoes": "PONTO DE APOIO Buffet livre Atendimento das 2125 11:00hs as 15:30h",
    "credencial": false,
    "pagina_pdf": 41,
    "revisar": [],
@@ -16852,10 +16945,10 @@
    "ramal": "",
    "km_inicio": 280.5,
    "fora_trilha_km": null,
-   "preco_min": 180.0,
-   "preco_max": 200.0,
+   "preco_min": 220.0,
+   "preco_max": 250.0,
    "preco_apartir": false,
-   "preco_texto": "Diária de: R$180,00 | a R$200,00 QT TPL / WC CL",
+   "preco_texto": "Diária de: R$ 220,00 | a R$ 250,00 QT TPL / WC CL",
    "incluso": "",
    "telefones": [
     {
@@ -17010,96 +17103,6 @@
    "tipo_acomodacao": ""
   },
   {
-   "id": "hff4f55f676",
-   "nome": "Restaurante Gomeral",
-   "municipio": "Gomeral (Guaratinguetá)",
-   "uf": "SP",
-   "tipo": "apoio",
-   "categoria": "Ponto de apoio",
-   "km_pdf": 34.0,
-   "ramal": "G",
-   "km_inicio": 283.0,
-   "fora_trilha_km": null,
-   "preco_min": null,
-   "preco_max": null,
-   "preco_apartir": false,
-   "preco_texto": "",
-   "incluso": "",
-   "telefones": [
-    {
-     "numero": "(12) 99759-7295",
-     "whatsapp": false,
-     "movel": true
-    },
-    {
-     "numero": "(12) 99728-1087",
-     "whatsapp": false,
-     "movel": true
-    }
-   ],
-   "contato": "",
-   "email": "",
-   "site": "",
-   "instagram": "restaurantegomer_oficial",
-   "endereco": "",
-   "observacoes": "",
-   "credencial": false,
-   "pagina_pdf": 42,
-   "revisar": [],
-   "origem": "pdf_ed19",
-   "comodidades": [
-    "cartao",
-    "refeicoes",
-    "wifi"
-   ],
-   "tipo_acomodacao": ""
-  },
-  {
-   "id": "hed114ec170",
-   "nome": "Hospedaria da Lena",
-   "municipio": "Gomeral (Guaratinguetá)",
-   "uf": "SP",
-   "tipo": "hospedagem",
-   "categoria": "Hospedaria",
-   "km_pdf": 30.0,
-   "ramal": "G",
-   "km_inicio": 287.0,
-   "fora_trilha_km": null,
-   "preco_min": 120.0,
-   "preco_max": 180.0,
-   "preco_apartir": false,
-   "preco_texto": "Diária de: R$ 120,00 | a R$ 180,00",
-   "incluso": "",
-   "telefones": [
-    {
-     "numero": "(12) 99728-1087",
-     "whatsapp": true,
-     "movel": true
-    }
-   ],
-   "contato": "SLG / WC CL",
-   "email": "",
-   "site": "",
-   "instagram": "",
-   "endereco": "Estrada Cênica, 2075 - Gomeral",
-   "observacoes": "",
-   "credencial": false,
-   "pagina_pdf": 42,
-   "revisar": [],
-   "origem": "pdf_ed19",
-   "comodidades": [
-    "cafe",
-    "cartao",
-    "estac_bike",
-    "estacionamento",
-    "lavanderia",
-    "pix",
-    "refeicoes",
-    "wifi"
-   ],
-   "tipo_acomodacao": ""
-  },
-  {
    "id": "h8a46753835",
    "nome": "Pousada Aconchego",
    "municipio": "Gomeral (Guaratinguetá)",
@@ -17135,6 +17138,89 @@
    "comodidades": [
     "cafe",
     "estacionamento",
+    "wifi"
+   ],
+   "tipo_acomodacao": "Casa do Peregrino"
+  },
+  {
+   "id": "h610cda30cb",
+   "nome": "Chalé Gomeral",
+   "municipio": "Gomeral (Guaratinguetá)",
+   "uf": "SP",
+   "tipo": "hospedagem",
+   "categoria": "Chalé",
+   "km_pdf": 30.0,
+   "ramal": "G",
+   "km_inicio": 287.0,
+   "fora_trilha_km": null,
+   "preco_min": 100.0,
+   "preco_max": null,
+   "preco_apartir": false,
+   "preco_texto": "Diária de R$100,00",
+   "incluso": "Almoço R$30,00",
+   "telefones": [
+    {
+     "numero": "(12) 99742-0182",
+     "whatsapp": false,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "",
+   "site": "",
+   "instagram": "",
+   "endereco": "Estrada Cênica, 1002",
+   "observacoes": "",
+   "credencial": false,
+   "pagina_pdf": 42,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "cafe",
+    "lavanderia",
+    "refeicoes",
+    "wifi"
+   ],
+   "tipo_acomodacao": "Pousada"
+  },
+  {
+   "id": "h7dba3b0f38",
+   "nome": "Pousada D. Ana",
+   "municipio": "Gomeral (Guaratinguetá)",
+   "uf": "SP",
+   "tipo": "hospedagem",
+   "categoria": "Pousada",
+   "km_pdf": 30.0,
+   "ramal": "G",
+   "km_inicio": 287.0,
+   "fora_trilha_km": null,
+   "preco_min": 70.0,
+   "preco_max": null,
+   "preco_apartir": true,
+   "preco_texto": "Diária a partir de R$70,00 QT TPL/WC CL",
+   "incluso": "",
+   "telefones": [
+    {
+     "numero": "(12) 99778-6099",
+     "whatsapp": false,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "",
+   "site": "",
+   "instagram": "",
+   "endereco": "Estrada Municipal, 9000",
+   "observacoes": "",
+   "credencial": false,
+   "pagina_pdf": 42,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "cafe",
+    "estacionamento",
+    "lavanderia",
+    "refeicoes",
     "wifi"
    ],
    "tipo_acomodacao": "Casa do Peregrino"
@@ -17455,89 +17541,6 @@
    "tipo_acomodacao": "Hostel"
   },
   {
-   "id": "h610cda30cb",
-   "nome": "Chalé Gomeral",
-   "municipio": "Gomeral (Guaratinguetá)",
-   "uf": "SP",
-   "tipo": "hospedagem",
-   "categoria": "Chalé",
-   "km_pdf": 30.0,
-   "ramal": "G",
-   "km_inicio": 287.0,
-   "fora_trilha_km": null,
-   "preco_min": 100.0,
-   "preco_max": null,
-   "preco_apartir": false,
-   "preco_texto": "Diária de R$100,00",
-   "incluso": "Almoço R$30,00",
-   "telefones": [
-    {
-     "numero": "(12) 99742-0182",
-     "whatsapp": false,
-     "movel": true
-    }
-   ],
-   "contato": "",
-   "email": "",
-   "site": "",
-   "instagram": "",
-   "endereco": "Estrada Cênica, 1002",
-   "observacoes": "",
-   "credencial": false,
-   "pagina_pdf": 43,
-   "revisar": [],
-   "origem": "pdf_ed19",
-   "comodidades": [
-    "cafe",
-    "lavanderia",
-    "refeicoes",
-    "wifi"
-   ],
-   "tipo_acomodacao": "Pousada"
-  },
-  {
-   "id": "h7dba3b0f38",
-   "nome": "Pousada D. Ana",
-   "municipio": "Gomeral (Guaratinguetá)",
-   "uf": "SP",
-   "tipo": "hospedagem",
-   "categoria": "Pousada",
-   "km_pdf": 30.0,
-   "ramal": "G",
-   "km_inicio": 287.0,
-   "fora_trilha_km": null,
-   "preco_min": 70.0,
-   "preco_max": null,
-   "preco_apartir": true,
-   "preco_texto": "Diária a partir de R$70,00 QT TPL/WC CL",
-   "incluso": "",
-   "telefones": [
-    {
-     "numero": "(12) 99778-6099",
-     "whatsapp": false,
-     "movel": true
-    }
-   ],
-   "contato": "",
-   "email": "",
-   "site": "",
-   "instagram": "",
-   "endereco": "Estrada Municipal, 9000",
-   "observacoes": "",
-   "credencial": false,
-   "pagina_pdf": 43,
-   "revisar": [],
-   "origem": "pdf_ed19",
-   "comodidades": [
-    "cafe",
-    "estacionamento",
-    "lavanderia",
-    "refeicoes",
-    "wifi"
-   ],
-   "tipo_acomodacao": "Casa do Peregrino"
-  },
-  {
    "id": "h22e788d82f",
    "nome": "Pousada Siqueira",
    "municipio": "Gomeral (Guaratinguetá)",
@@ -17630,11 +17633,11 @@
    "ramal": "G",
    "km_inicio": 287.0,
    "fora_trilha_km": null,
-   "preco_min": 120.0,
+   "preco_min": 140.0,
    "preco_max": null,
    "preco_apartir": false,
-   "preco_texto": "Diária de: R$120,00",
-   "incluso": "Incluso Jantar e Café",
+   "preco_texto": "Diária de: | R$ 140,00",
+   "incluso": "Incluso Jantar e Café da manhã",
    "telefones": [
     {
      "numero": "(12) 99793-4303",
@@ -17664,15 +17667,15 @@
    "tipo_acomodacao": "Pousada"
   },
   {
-   "id": "h474a26397e",
+   "id": "h2e967f32ae",
    "nome": "Café no Caminho",
    "municipio": "Gomeral (Guaratinguetá)",
    "uf": "SP",
    "tipo": "apoio",
    "categoria": "Ponto de apoio",
-   "km_pdf": 29.0,
+   "km_pdf": 30.0,
    "ramal": "G",
-   "km_inicio": 288.0,
+   "km_inicio": 287.0,
    "fora_trilha_km": null,
    "preco_min": null,
    "preco_max": null,
@@ -17746,6 +17749,96 @@
     "wifi"
    ],
    "tipo_acomodacao": "Hospedaria rural"
+  },
+  {
+   "id": "h3363967749",
+   "nome": "Restaurante Gomeral",
+   "municipio": "Gomeral (Guaratinguetá)",
+   "uf": "SP",
+   "tipo": "apoio",
+   "categoria": "Ponto de apoio",
+   "km_pdf": 28.7,
+   "ramal": "",
+   "km_inicio": 288.3,
+   "fora_trilha_km": null,
+   "preco_min": null,
+   "preco_max": null,
+   "preco_apartir": false,
+   "preco_texto": "",
+   "incluso": "",
+   "telefones": [
+    {
+     "numero": "(12) 99759-7295",
+     "whatsapp": false,
+     "movel": true
+    },
+    {
+     "numero": "(12) 99728-1087",
+     "whatsapp": false,
+     "movel": true
+    }
+   ],
+   "contato": "",
+   "email": "",
+   "site": "",
+   "instagram": "restaurantegomer_oficial",
+   "endereco": "",
+   "observacoes": "",
+   "credencial": false,
+   "pagina_pdf": 43,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "cartao",
+    "refeicoes",
+    "wifi"
+   ],
+   "tipo_acomodacao": ""
+  },
+  {
+   "id": "h4ce0bd192d",
+   "nome": "Hospedaria da Lena",
+   "municipio": "Gomeral (Guaratinguetá)",
+   "uf": "SP",
+   "tipo": "hospedagem",
+   "categoria": "Hospedaria",
+   "km_pdf": 28.7,
+   "ramal": "",
+   "km_inicio": 288.3,
+   "fora_trilha_km": null,
+   "preco_min": 120.0,
+   "preco_max": 180.0,
+   "preco_apartir": false,
+   "preco_texto": "Diária de: R$ 120,00 | a R$ 180,00",
+   "incluso": "",
+   "telefones": [
+    {
+     "numero": "(12) 99728-1087",
+     "whatsapp": false,
+     "movel": true
+    }
+   ],
+   "contato": "SLG / WC CL",
+   "email": "",
+   "site": "",
+   "instagram": "",
+   "endereco": "Estrada Cênica, 2075 - Gomeral",
+   "observacoes": "",
+   "credencial": false,
+   "pagina_pdf": 43,
+   "revisar": [],
+   "origem": "pdf_ed19",
+   "comodidades": [
+    "cafe",
+    "cartao",
+    "estac_bike",
+    "estacionamento",
+    "lavanderia",
+    "pix",
+    "refeicoes",
+    "wifi"
+   ],
+   "tipo_acomodacao": ""
   },
   {
    "id": "h3cedc7c0c6",
@@ -18194,10 +18287,10 @@
    "ramal": "G",
    "km_inicio": 289.0,
    "fora_trilha_km": null,
-   "preco_min": 120.0,
-   "preco_max": 160.0,
+   "preco_min": 180.0,
+   "preco_max": null,
    "preco_apartir": false,
-   "preco_texto": "Diária de: R$120,00 APTO/ SGL/ | a R$ 160,00 DBL/ TPL/ TV/FB",
+   "preco_texto": "Diária de: APTO/ SGL/ | R$ 180,00 DBL/ TPL/ TV/FB",
    "incluso": "",
    "telefones": [
     {
@@ -19094,7 +19187,7 @@
    "email": "",
    "site": "",
    "instagram": "",
-   "endereco": "Área para descanso PONTO DE APOIO",
+   "endereco": "Área para descanso",
    "observacoes": "",
    "credencial": false,
    "pagina_pdf": 46,
